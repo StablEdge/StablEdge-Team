@@ -11,7 +11,7 @@ Avec le service que nous exploitons, les membres se connectent et peuvent s'en s
 ## Deux modes d'utilisation
 
 - **Utiliser le service que nous exploitons** : disponible dès l'activation, sans serveur à maintenir vous-même.
-- **Auto-hébergement** : installer le backend et la base de données sur vos propres serveurs.
+- **Auto-hébergement (prévu)** : installer le backend sur vos propres serveurs ; contactez-nous si besoin.
 
 ## Différences avec StablEdge Me
 
@@ -19,9 +19,9 @@ Avec le service que nous exploitons, les membres se connectent et peuvent s'en s
 |---|---|---|
 | Public | Particuliers | Équipes et entreprises |
 | Compte | Inutile | Connexion des membres |
-| Modèles | Vous connectez vos fournisseurs | Service que nous exploitons : nous connectons et facturons en une fois ; auto-hébergé : vous connectez vos fournisseurs |
+| Modèles | Vous connectez vos fournisseurs | Service que nous exploitons : nous connectons et facturons en une fois ; auto-hébergé (prévu) : vous connectez vos fournisseurs |
 | Fonctions d'équipe | Aucune | Attribution de tâches, validation sur un tableau, collaboration, base de connaissances, back-office d'administration |
-| Déploiement | Uniquement sur votre ordinateur | Le service que nous exploitons, ou l'auto-hébergement |
+| Déploiement | Uniquement sur votre ordinateur | Le service que nous exploitons ; l'auto-hébergement est prévu |
 | Licence | FSL-1.1-ALv2 | Licence source-available StablEdge |
 
 ## Code

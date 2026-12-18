@@ -11,7 +11,7 @@ Com o serviço que operamos, os membros entram e já podem usar: nós conectamos
 ## Duas formas de usar
 
 - **Usar o serviço que operamos**: depois de ativado, é só usar, sem precisar manter servidores por conta própria.
-- **Implantação própria**: instalar o backend e o banco de dados nos seus próprios servidores.
+- **Implantação própria (planejada)**: instalar o backend nos seus próprios servidores; fale conosco se precisar.
 
 ## Diferenças em relação ao StablEdge Me
 
@@ -19,9 +19,9 @@ Com o serviço que operamos, os membros entram e já podem usar: nós conectamos
 |---|---|---|
 | Voltado para | Pessoas | Equipes e empresas |
 | Conta | Não precisa | Membros fazem login |
-| Modelos | Você conecta seus provedores | Serviço que operamos: conectamos e cobramos em uma só fatura; implantação própria: você conecta seus provedores |
+| Modelos | Você conecta seus provedores | Serviço que operamos: conectamos e cobramos em uma só fatura; implantação própria (planejada): você conecta seus provedores |
 | Recursos de equipe | Nenhum | Atribuir tarefas, revisão em quadro, colaboração, base de conhecimento, painel administrativo |
-| Implantação | Só no seu próprio computador | Usar o serviço que operamos ou implantar por conta própria |
+| Implantação | Só no seu próprio computador | Usar o serviço que operamos; a implantação própria está planejada |
 | Licença | FSL-1.1-ALv2 | Licença de código disponível da StablEdge |
 
 ## Código

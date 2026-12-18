@@ -11,7 +11,7 @@ Con el servicio que operamos, los miembros entran y empiezan a usarlo: nosotros 
 ## Dos formas de usarlo
 
 - **Usar el servicio que operamos**: tras activarlo, se usa directamente, sin mantener servidores por tu cuenta.
-- **Autoalojamiento**: instalar el backend y la base de datos en tus propios servidores.
+- **Autoalojamiento (previsto)**: instalar el backend en tus propios servidores; contáctanos si lo necesitas.
 
 ## Diferencias con StablEdge Me
 
@@ -19,9 +19,9 @@ Con el servicio que operamos, los miembros entran y empiezan a usarlo: nosotros 
 |---|---|---|
 | Dirigido a | Personas | Equipos y empresas |
 | Cuenta | No hace falta | Los miembros inician sesión |
-| Modelos | Conectas tus proveedores | Servicio que operamos: conectamos nosotros y cobramos todo junto; autoalojado: conectas tus proveedores |
+| Modelos | Conectas tus proveedores | Servicio que operamos: conectamos nosotros y cobramos todo junto; autoalojado (previsto): conectas tus proveedores |
 | Funciones de equipo | Ninguna | Asignar tareas, revisión en tablero, colaboración, base de conocimientos, panel de administración |
-| Despliegue | Solo en tu propio ordenador | El servicio que operamos o autoalojamiento |
+| Despliegue | Solo en tu propio ordenador | El servicio que operamos; el autoalojamiento está previsto |
 | Licencia | FSL-1.1-ALv2 | Licencia de código disponible de StablEdge |
 
 ## Código

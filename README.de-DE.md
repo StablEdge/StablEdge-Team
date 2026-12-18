@@ -11,7 +11,7 @@ Beim von uns betriebenen Dienst melden sich Mitglieder an und können sofort los
 ## Zwei Nutzungsarten
 
 - **Unseren Dienst nutzen**: nach der Freischaltung sofort loslegen, ohne eigene Server zu betreiben.
-- **Selbst hosten**: Backend und Datenbank auf deinem eigenen Server installieren.
+- **Selbst hosten (geplant)**: das Backend auf deinem eigenen Server installieren; bei Bedarf kontaktiere uns.
 
 ## Unterschiede zu StablEdge Me
 
@@ -19,9 +19,9 @@ Beim von uns betriebenen Dienst melden sich Mitglieder an und können sofort los
 |---|---|---|
 | Zielgruppe | Privatpersonen | Teams und Unternehmen |
 | Konto | nicht nötig | Mitglieder melden sich an |
-| Modelle | eigene Anbieter anbinden | unser Dienst: wir binden sie an und rechnen einheitlich ab; selbst gehostet: eigene Anbieter anbinden |
+| Modelle | eigene Anbieter anbinden | unser Dienst: wir binden sie an und rechnen einheitlich ab; selbst gehostet (geplant): eigene Anbieter anbinden |
 | Teamfunktionen | keine | Aufgaben verteilen, Abnahme auf einem Board, Zusammenarbeit, Wissensbasis, Admin-Backend |
-| Betrieb | nur auf deinem eigenen Computer | unseren Dienst nutzen oder selbst hosten |
+| Betrieb | nur auf deinem eigenen Computer | unseren Dienst nutzen; selbst hosten ist geplant |
 | Lizenz | FSL-1.1-ALv2 | StablEdge Source-available-Lizenz |
 
 ## Code

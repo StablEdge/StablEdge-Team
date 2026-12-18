@@ -11,7 +11,7 @@ Apabila menggunakan perkhidmatan yang kami kendalikan, ahli log masuk dan terus 
 ## Dua cara penggunaan
 
 - **Guna perkhidmatan yang kami kendalikan**: selepas diaktifkan, terus boleh digunakan, tanpa perlu menyelenggara pelayan sendiri.
-- **Pasang sendiri**: letakkan bahagian belakang dan pangkalan data pada pelayan anda sendiri.
+- **Pasang sendiri (dalam perancangan)**: letakkan bahagian belakang pada pelayan anda sendiri; hubungi kami jika perlu.
 
 ## Perbezaan dengan StablEdge Me
 
@@ -19,9 +19,9 @@ Apabila menggunakan perkhidmatan yang kami kendalikan, ahli log masuk dan terus 
 |---|---|---|
 | Untuk | Individu | Pasukan dan perniagaan |
 | Akaun | Tidak perlu | Ahli log masuk |
-| Model | Sambungkan penyedia sendiri | Perkhidmatan kami: kami sambungkan dan bil di satu tempat; pasang sendiri: sambungkan penyedia sendiri |
+| Model | Sambungkan penyedia sendiri | Perkhidmatan kami: kami sambungkan dan bil di satu tempat; pasang sendiri (dalam perancangan): sambungkan penyedia sendiri |
 | Ciri pasukan | Tiada | Beri tugasan, semakan di papan, kerjasama, pangkalan pengetahuan, konsol pentadbir |
-| Pengedaran | Hanya pada komputer anda sendiri | Guna perkhidmatan yang kami kendalikan, atau pasang sendiri |
+| Pengedaran | Hanya pada komputer anda sendiri | Guna perkhidmatan yang kami kendalikan; pasang sendiri dalam perancangan |
 | Lesen | FSL-1.1-ALv2 | Lesen StablEdge kod sumber tersedia |
 
 ## Kod

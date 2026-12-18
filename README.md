@@ -11,7 +11,7 @@ With the service we run, members can log in and start using it: we connect the m
 ## Two ways to use it
 
 - **Use the service we run**: sign up and use it right away, with no servers to maintain yourself.
-- **Self-host**: install the backend and database on your own servers.
+- **Self-host (planned)**: install the backend on your own servers; contact us if you need it.
 
 ## How it differs from StablEdge Me
 
@@ -19,9 +19,9 @@ With the service we run, members can log in and start using it: we connect the m
 |---|---|---|
 | Built for | Individuals | Teams and businesses |
 | Account | Not required | Members log in |
-| Models | Connect your own providers | Service we run: we connect them and bill in one place; self-hosted: connect your own providers |
+| Models | Connect your own providers | Service we run: we connect them and bill in one place; self-hosted (planned): connect your own providers |
 | Team features | None | Assign tasks, review on a board, collaboration, knowledge base, admin console |
-| Deployment | Only on your own computer | Use the service we run, or self-host |
+| Deployment | Only on your own computer | Use the service we run; self-hosting is planned |
 | License | FSL-1.1-ALv2 | StablEdge source-available license |
 
 ## Code
