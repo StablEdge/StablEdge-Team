@@ -21,12 +21,6 @@ StablEdge Edição Team é um assistente de desktop com IA para equipes e empres
 - **Tarefas recebidas têm limite de permissões**: nas tarefas atribuídas por um colega, o Agent no máximo altera código deste computador; commit ou push exigem sua aprovação a cada vez. Executar comandos e acessar a Internet não é permitido por padrão; você pode liberar isso separadamente para colegas de confiança.
 - **Tarefas externas**: é possível receber tarefas do GitHub e do Feishu. Suas próprias tarefas não são sincronizadas por padrão com plataformas externas.
 
-### Funcionários de IA (versão prévia)
-
-- **Criar funções**: defina as responsabilidades de cada funcionário de IA, escolha o modelo e as ferramentas disponíveis e anexe materiais. Cada função tem sua própria memória e experiência.
-- **Montar equipes**: escolha um responsável e alguns membros. Inclui modelos de equipe de código, design de produto, design gráfico etc.
-- **Trabalhar no escritório**: entregue a tarefa à equipe; o responsável divide a tarefa, distribui o trabalho e aceita os resultados, e o andamento e os resultados dos membros aparecem no chat do grupo e no quadro de tarefas. Dá para definir um limite de Tokens por rodada de conversa.
-
 ### Colaborar com colegas
 
 - **Encaminhar conversas**: encaminhe a um colega o que você conversou com o Agent, com recado e anexos se quiser. A outra pessoa pode responder ou adicionar à própria lista de tarefas.
@@ -42,6 +36,12 @@ StablEdge Edição Team é um assistente de desktop com IA para equipes e empres
 ### Habilidades da empresa
 
 Documente as práticas que funcionam como habilidades e publique para o seu departamento ou para toda a empresa. Os administradores podem ativar, desativar e ajustar o escopo de visibilidade.
+
+### Funcionários de IA (versão prévia)
+
+- **Criar funções**: defina as responsabilidades de cada funcionário de IA, escolha o modelo e as ferramentas disponíveis e anexe materiais. Cada função tem sua própria memória e experiência.
+- **Montar equipes**: escolha um responsável e alguns membros. Inclui modelos de equipe de código, design de produto, design gráfico etc.
+- **Trabalhar no escritório**: entregue a tarefa à equipe; o responsável divide a tarefa, distribui o trabalho e aceita os resultados, e o andamento e os resultados dos membros aparecem no chat do grupo e no quadro de tarefas. Dá para definir um limite de Tokens por rodada de conversa.
 
 ## Painel de administração
 

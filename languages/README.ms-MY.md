@@ -21,12 +21,6 @@ StablEdge Edisi Pasukan ialah pembantu desktop AI untuk pasukan dan perusahaan, 
 - **Tugasan yang diberi mempunyai had kebenaran**: bagi tugasan yang diberi oleh rakan sekerja, Agent paling banyak hanya boleh mengubah kod pada mesin ini; commit atau push memerlukan kelulusan anda setiap kali. Menjalankan arahan dan mengakses rangkaian tidak dibenarkan secara lalai, tetapi anda boleh membukanya secara berasingan untuk rakan sekerja yang anda percayai.
 - **Sambung tugasan luaran**: boleh menerima tugasan daripada GitHub dan Feishu. Tugasan anda sendiri secara lalai tidak disegerakkan ke platform luaran.
 
-### Pekerja AI (versi pratonton)
-
-- **Cipta peranan**: tetapkan tanggungjawab untuk setiap pekerja AI, pilih model dan alat yang boleh digunakan, dan lampirkan bahan. Setiap peranan mempunyai memori dan pengalaman sendiri.
-- **Bentuk pasukan**: pilih seorang ketua dan beberapa ahli. Tersedia templat pasukan untuk kod, reka bentuk produk, reka bentuk grafik dan lain-lain.
-- **Bekerja di pejabat**: berikan tugasan kepada pasukan; ketua memecahkan tugasan, mengagihkan kerja dan menerima hasilnya, manakala kemajuan dan hasil ahli dipaparkan dalam sembang kumpulan dan Papan tugasan. Had Token boleh ditetapkan untuk setiap pusingan perbualan.
-
 ### Bekerjasama dengan rakan sekerja
 
 - **Majukan perbualan**: hantar kandungan perbualan dengan Agent kepada rakan sekerja, dengan nota dan lampiran. Penerima boleh membalas, atau menambahnya ke dalam senarai tugasan sendiri.
@@ -42,6 +36,12 @@ StablEdge Edisi Pasukan ialah pembantu desktop AI untuk pasukan dan perusahaan, 
 ### Kemahiran syarikat
 
 Tuliskan cara kerja yang berguna sebagai Kemahiran dan terbitkan kepada jabatan anda atau seluruh syarikat. Pentadbir boleh mengaktifkan, menyahaktifkan dan menyesuaikan skop keterlihatan.
+
+### Pekerja AI (versi pratonton)
+
+- **Cipta peranan**: tetapkan tanggungjawab untuk setiap pekerja AI, pilih model dan alat yang boleh digunakan, dan lampirkan bahan. Setiap peranan mempunyai memori dan pengalaman sendiri.
+- **Bentuk pasukan**: pilih seorang ketua dan beberapa ahli. Tersedia templat pasukan untuk kod, reka bentuk produk, reka bentuk grafik dan lain-lain.
+- **Bekerja di pejabat**: berikan tugasan kepada pasukan; ketua memecahkan tugasan, mengagihkan kerja dan menerima hasilnya, manakala kemajuan dan hasil ahli dipaparkan dalam sembang kumpulan dan Papan tugasan. Had Token boleh ditetapkan untuk setiap pusingan perbualan.
 
 ## Konsol pentadbir
 

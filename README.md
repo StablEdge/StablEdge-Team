@@ -21,12 +21,6 @@ StablEdge Team is a source-available AI desktop assistant for teams and companie
 - **Tasks you receive have limited permissions**: For a task sent by a colleague, the Agent can go no further than editing code on this computer, and commits or pushes need your approval each time. Running commands and internet access are not allowed by default; you can allow them individually for colleagues you trust.
 - **Connect external tasks**: Tasks from GitHub and Feishu can be received. Your own tasks are not synced to external platforms by default.
 
-### AI employees (preview)
-
-- **Create a role**: Write up the responsibilities of each AI employee, choose its model and the tools it can use, and attach reference material. A role has its own memory and experience.
-- **Build a team**: Pick a lead and a few members. Built-in templates include coding, product design and graphic design.
-- **Work in the office**: Hand tasks to a team; the lead splits them up, assigns work and reviews results, and members' progress and results show up in the group chat and on the task board. You can set a Token limit for each round of a conversation.
-
 ### Work with colleagues
 
 - **Forward a conversation**: Forward what you discussed with the Agent to a colleague, with an optional note and attachments. They can reply, or add it to their own to-dos.
@@ -42,6 +36,12 @@ StablEdge Team is a source-available AI desktop assistant for teams and companie
 ### Company skills
 
 Write good practices up as skills and publish them to your department or the whole company. Admins can enable or disable them and adjust who can see them.
+
+### AI employees (preview)
+
+- **Create a role**: Write up the responsibilities of each AI employee, choose its model and the tools it can use, and attach reference material. A role has its own memory and experience.
+- **Build a team**: Pick a lead and a few members. Built-in templates include coding, product design and graphic design.
+- **Work in the office**: Hand tasks to a team; the lead splits them up, assigns work and reviews results, and members' progress and results show up in the group chat and on the task board. You can set a Token limit for each round of a conversation.
 
 ## Admin console
 

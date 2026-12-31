@@ -21,12 +21,6 @@ StablEdge Team-Edition ist ein KI-Desktop-Assistent für Teams und Unternehmen, 
 - **Delegierte Aufgaben haben eine Berechtigungsobergrenze**: Bei Aufgaben, die Kollegen dir schicken, darf der Agent höchstens Code auf dem lokalen Rechner ändern; Commits oder Pushes brauchen jedes Mal deine Freigabe. Ob er Befehle ausführen und aufs Internet zugreifen darf, ist standardmäßig nicht erlaubt; für Kollegen, denen du vertraust, kannst du es einzeln freigeben.
 - **Externe Aufgaben anbinden**: Aufgaben von GitHub oder Feishu können empfangen werden. Eigene Aufgaben werden standardmäßig nicht an externe Plattformen synchronisiert.
 
-### KI-Mitarbeiter (Vorschauversion)
-
-- **Rollen erstellen**: für jeden KI-Mitarbeiter die Zuständigkeiten beschreiben, Modell und nutzbare Tools wählen und Materialien anhängen. Eine Rolle hat ihr eigenes Gedächtnis und eigene Erfahrungen.
-- **Teams bilden**: eine Leitungsperson und einige Mitglieder wählen. Vorlagen gibt es für Teams wie Entwicklung, Produktdesign und Grafikdesign.
-- **Im Büro arbeiten**: Aufgaben an das Team übergeben; die Leitung zerlegt Aufgaben, verteilt sie und nimmt ab, Fortschritt und Ergebnisse der Mitglieder erscheinen im Gruppenchat und auf dem Aufgaben-Board. Für jede Gesprächsrunde lässt sich ein Token-Limit festlegen.
-
 ### Mit Kollegen zusammenarbeiten
 
 - **Unterhaltung weiterleiten**: Inhalte aus dem Gespräch mit dem Agent an Kollegen weiterleiten, mit Nachricht und Anhängen. Der Empfänger kann antworten oder den Eintrag zu seinen eigenen To-dos hinzufügen.
@@ -42,6 +36,12 @@ StablEdge Team-Edition ist ein KI-Desktop-Assistent für Teams und Unternehmen, 
 ### Unternehmensfähigkeiten
 
 Gute Vorgehensweisen werden als Fähigkeiten festgehalten und für die eigene Abteilung oder das ganze Unternehmen veröffentlicht. Administratoren können sie aktivieren, deaktivieren und den sichtbaren Bereich anpassen.
+
+### KI-Mitarbeiter (Vorschauversion)
+
+- **Rollen erstellen**: für jeden KI-Mitarbeiter die Zuständigkeiten beschreiben, Modell und nutzbare Tools wählen und Materialien anhängen. Eine Rolle hat ihr eigenes Gedächtnis und eigene Erfahrungen.
+- **Teams bilden**: eine Leitungsperson und einige Mitglieder wählen. Vorlagen gibt es für Teams wie Entwicklung, Produktdesign und Grafikdesign.
+- **Im Büro arbeiten**: Aufgaben an das Team übergeben; die Leitung zerlegt Aufgaben, verteilt sie und nimmt ab, Fortschritt und Ergebnisse der Mitglieder erscheinen im Gruppenchat und auf dem Aufgaben-Board. Für jede Gesprächsrunde lässt sich ein Token-Limit festlegen.
 
 ## Admin-Konsole
 

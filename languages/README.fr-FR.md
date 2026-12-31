@@ -21,12 +21,6 @@ StablEdge Édition Team est un assistant de bureau IA pour les équipes et les e
 - **Les tâches confiées ont un plafond de permissions** : pour une tâche envoyée par un collègue, l'Agent peut au maximum modifier le code local ; un commit ou un push demande votre accord à chaque fois. L'exécution de commandes et l'accès à Internet ne sont pas autorisés par défaut ; vous pouvez les ouvrir individuellement aux collègues en qui vous avez confiance.
 - **Connecter des tâches externes** : peut recevoir les tâches envoyées depuis GitHub ou Feishu. Vos propres tâches ne sont pas synchronisées par défaut vers des plateformes externes.
 
-### Employés IA (préversion)
-
-- **Créer un rôle** : décrivez les missions de chaque employé IA, choisissez le modèle et les outils disponibles, joignez des documents. Un rôle a sa propre mémoire et sa propre expérience.
-- **Former une équipe** : choisissez un responsable et plusieurs membres. Des modèles d'équipe sont fournis pour le code, le design produit, le design graphique, etc.
-- **Travailler au bureau** : confiez une tâche à l'équipe ; le responsable la découpe, la répartit et valide, et l'avancement et les résultats des membres s'affichent dans le chat de groupe et le tableau des tâches. Vous pouvez fixer une limite de Token pour chaque tour de conversation.
-
 ### Collaborer avec des collègues
 
 - **Transférer une conversation** : transmettez à un collègue ce dont vous avez parlé avec l'Agent, avec un commentaire et des pièces jointes. Le destinataire peut répondre ou l'ajouter à ses propres tâches.
@@ -42,6 +36,12 @@ StablEdge Édition Team est un assistant de bureau IA pour les équipes et les e
 ### Compétences de l'entreprise
 
 Rédigez les bonnes pratiques sous forme de compétences et publiez-les pour votre département ou pour toute l'entreprise. Les administrateurs peuvent les activer, les désactiver et ajuster la visibilité.
+
+### Employés IA (préversion)
+
+- **Créer un rôle** : décrivez les missions de chaque employé IA, choisissez le modèle et les outils disponibles, joignez des documents. Un rôle a sa propre mémoire et sa propre expérience.
+- **Former une équipe** : choisissez un responsable et plusieurs membres. Des modèles d'équipe sont fournis pour le code, le design produit, le design graphique, etc.
+- **Travailler au bureau** : confiez une tâche à l'équipe ; le responsable la découpe, la répartit et valide, et l'avancement et les résultats des membres s'affichent dans le chat de groupe et le tableau des tâches. Vous pouvez fixer une limite de Token pour chaque tour de conversation.
 
 ## Console d'administration
 

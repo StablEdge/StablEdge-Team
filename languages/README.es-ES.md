@@ -21,12 +21,6 @@ StablEdge Edición Team es un asistente de escritorio con IA para equipos y empr
 - **Las tareas recibidas tienen un límite de permisos**: en las tareas que te asigna un compañero, el Agent como máximo modifica código de este equipo; el commit y el push requieren tu aprobación cada vez. Ejecutar comandos y acceder a Internet no están permitidos de forma predeterminada; puedes habilitarlos por separado para compañeros de confianza.
 - **Tareas externas**: se pueden recibir tareas de GitHub y Feishu. Tus propias tareas no se sincronizan de forma predeterminada con plataformas externas.
 
-### Empleados de IA (versión preliminar)
-
-- **Crear roles**: define las responsabilidades de cada empleado de IA, elige su modelo y las herramientas disponibles, y añade material de referencia. Cada rol tiene su propia memoria y experiencia.
-- **Formar equipos**: elige a un responsable y a varios miembros. Incluye plantillas de equipo de código, diseño de producto, diseño gráfico, etc.
-- **Trabajar en la oficina**: entrega la tarea al equipo; el responsable la divide, reparte el trabajo y acepta los resultados, y el avance y los resultados de los miembros aparecen en el chat grupal y en el tablero de tareas. Se puede fijar un límite de Tokens por ronda de conversación.
-
 ### Colaborar con compañeros
 
 - **Reenviar conversaciones**: reenvía a un compañero lo que has hablado con el Agent, con un mensaje y archivos adjuntos si quieres. El destinatario puede responder o añadirlo a sus propias tareas pendientes.
@@ -42,6 +36,12 @@ StablEdge Edición Team es un asistente de escritorio con IA para equipos y empr
 ### Habilidades de la empresa
 
 Documenta las prácticas que funcionan como habilidades y publícalas para tu departamento o para toda la empresa. Los administradores pueden activarlas, desactivarlas y ajustar el alcance de visibilidad.
+
+### Empleados de IA (versión preliminar)
+
+- **Crear roles**: define las responsabilidades de cada empleado de IA, elige su modelo y las herramientas disponibles, y añade material de referencia. Cada rol tiene su propia memoria y experiencia.
+- **Formar equipos**: elige a un responsable y a varios miembros. Incluye plantillas de equipo de código, diseño de producto, diseño gráfico, etc.
+- **Trabajar en la oficina**: entrega la tarea al equipo; el responsable la divide, reparte el trabajo y acepta los resultados, y el avance y los resultados de los miembros aparecen en el chat grupal y en el tablero de tareas. Se puede fijar un límite de Tokens por ronda de conversación.
 
 ## Panel de administración
 
