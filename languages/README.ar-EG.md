@@ -124,6 +124,12 @@ StablEdge إصدار الفرق مساعد سطح مكتب بالذكاء الا
    curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
    ```
 
+   إذا تعذّر فتح هذا العنوان، فاستخدم السكربت نفسه من GitHub:
+
+   ```
+   curl -fsSL https://github.com/StablEdge/StablEdge-Team/releases/latest/download/install.sh | sudo bash
+   ```
+
    افتراضيًا، يصبح عنوان IP المحلي للخادم هو العنوان الذي يستخدمه الموظفون، لذا ثبّت للخادم عنوان IP ثابتًا أولًا.
 
    إذا منع تطبيق VPN أو بروكسي على حاسوب أحد الموظفين عنوان الشركة، فأضف العنوان أو عنوان IP للخادم إلى قائمة الاتصال المباشر (تجاوز البروكسي) الخاصة به.

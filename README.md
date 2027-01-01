@@ -124,6 +124,12 @@ The interface supports 15 languages, multiple windows, and light and dark themes
    curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
    ```
 
+   If you can't reach that address, use the same script from GitHub:
+
+   ```
+   curl -fsSL https://github.com/StablEdge/StablEdge-Team/releases/latest/download/install.sh | sudo bash
+   ```
+
    By default, the server's LAN IP becomes the address employees use, so give the server a fixed IP first.
 
    If a VPN or proxy app on an employee's computer blocks the company address, add the address or server IP to its direct (bypass) list.

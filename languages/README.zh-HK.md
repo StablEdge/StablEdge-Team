@@ -124,6 +124,12 @@ Agent 先讀懂整個儲存庫才動手：修改程式碼、執行建置和測�
    curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
    ```
 
+   這個地址打不開時，用 GitHub 上的同一份腳本：
+
+   ```
+   curl -fsSL https://github.com/StablEdge/StablEdge-Team/releases/latest/download/install.sh | sudo bash
+   ```
+
    預設用伺服器的內網 IP 作為訪問地址，請先把 IP 固定下來。
 
    員工電腦開著 VPN 或代理軟件、打不開公司網址時，把這個網址或伺服器 IP 設為直連。

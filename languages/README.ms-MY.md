@@ -124,6 +124,12 @@ Antara muka menyokong 15 bahasa, berbilang tetingkap, serta tema cerah dan gelap
    curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
    ```
 
+   Jika anda tidak dapat membuka alamat ini, gunakan skrip yang sama dari GitHub:
+
+   ```
+   curl -fsSL https://github.com/StablEdge/StablEdge-Team/releases/latest/download/install.sh | sudo bash
+   ```
+
    Secara lalai, IP LAN pelayan menjadi alamat yang digunakan oleh pekerja, jadi tetapkan IP tetap untuk pelayan terlebih dahulu.
 
    Jika aplikasi VPN atau proksi pada komputer pekerja menghalang alamat syarikat, tambahkan alamat atau IP pelayan ke senarai sambungan terus (bypass) aplikasi itu.

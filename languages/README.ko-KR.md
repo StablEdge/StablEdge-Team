@@ -124,6 +124,12 @@ Feishu, DingTalk, WeCom, WeChat, QQ, Telegram, Slack, Discord에서 내 컴퓨�
    curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
    ```
 
+   이 주소에 접속할 수 없으면 GitHub에 있는 같은 스크립트를 사용하세요:
+
+   ```
+   curl -fsSL https://github.com/StablEdge/StablEdge-Team/releases/latest/download/install.sh | sudo bash
+   ```
+
    기본적으로 서버의 LAN IP가 직원이 사용하는 주소가 되므로 먼저 IP를 고정하세요.
 
    직원 컴퓨터의 VPN 또는 프록시 앱이 회사 주소를 막으면 해당 주소나 서버 IP를 직접 연결(바이패스) 목록에 추가하세요.

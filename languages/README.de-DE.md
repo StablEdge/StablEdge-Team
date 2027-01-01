@@ -124,6 +124,12 @@ Die Oberfläche unterstützt 15 Sprachen, mehrere Fenster sowie ein helles und e
    curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
    ```
 
+   Wenn du diese Adresse nicht öffnen kannst, verwende dasselbe Skript von GitHub:
+
+   ```
+   curl -fsSL https://github.com/StablEdge/StablEdge-Team/releases/latest/download/install.sh | sudo bash
+   ```
+
    Standardmäßig wird die LAN-IP des Servers zur Adresse, die Mitarbeitende nutzen; vergib dem Server also zuerst eine feste IP.
 
    Wenn eine VPN- oder Proxy-App auf dem Computer eines Mitarbeitenden die Firmenadresse blockiert, trage die Adresse oder Server-IP in die Liste der direkten Verbindungen (Bypass) der App ein.

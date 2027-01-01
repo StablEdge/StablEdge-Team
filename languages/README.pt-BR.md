@@ -124,6 +124,12 @@ A interface é compatível com 15 idiomas, várias janelas e temas claro e escur
    curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
    ```
 
+   Se não conseguir acessar este endereço, use o mesmo script do GitHub:
+
+   ```
+   curl -fsSL https://github.com/StablEdge/StablEdge-Team/releases/latest/download/install.sh | sudo bash
+   ```
+
    Por padrão, o IP da LAN do servidor se torna o endereço que os funcionários usam, então defina primeiro um IP fixo para o servidor.
 
    Se um aplicativo de VPN ou proxy no computador de um funcionário bloquear o endereço da empresa, adicione o endereço ou o IP do servidor à lista de conexão direta (bypass) dele.

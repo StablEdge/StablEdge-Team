@@ -124,6 +124,12 @@ Feishu, DingTalk, WeCom, WeChat, QQ, Telegram, Slack, Discord-এর মাধ�
    curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
    ```
 
+   এই ঠিকানাটি খুলতে না পারলে GitHub থেকে একই স্ক্রিপ্ট ব্যবহার করুন:
+
+   ```
+   curl -fsSL https://github.com/StablEdge/StablEdge-Team/releases/latest/download/install.sh | sudo bash
+   ```
+
    ডিফল্টভাবে সার্ভারের LAN IP-ই কর্মীদের ব্যবহারের ঠিকানা হয়, তাই আগে IP স্থির করুন।
 
    কর্মীর কম্পিউটারে VPN বা প্রক্সি অ্যাপ চালু থাকলে এবং কোম্পানির ঠিকানা খুলতে না পারলে, সেই ঠিকানা বা সার্ভারের IP সরাসরি সংযোগের (বাইপাস) তালিকায় যোগ করুন।

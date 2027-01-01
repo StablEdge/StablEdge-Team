@@ -124,6 +124,12 @@ Feishu、DingTalk、WeCom、WeChat、QQ、Telegram、Slack、Discord から、�
    curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
    ```
 
+   このアドレスを開けない場合は、GitHub 上の同じスクリプトを使ってください：
+
+   ```
+   curl -fsSL https://github.com/StablEdge/StablEdge-Team/releases/latest/download/install.sh | sudo bash
+   ```
+
    既定ではサーバーの LAN IP が従業員のアクセス先になるので、先に IP を固定してください。
 
    従業員のパソコンで VPN やプロキシソフトが会社の URL をブロックする場合は、その URL またはサーバー IP を直接接続（バイパス）リストに追加してください。
