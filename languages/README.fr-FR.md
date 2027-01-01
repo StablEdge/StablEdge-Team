@@ -8,8 +8,11 @@ StablEdge Édition Team est un assistant de bureau IA pour les équipes et les e
 
 - **Les employés utilisent l'application de bureau** : compatible avec Windows, macOS et Linux ; connexion avec le compte de l'entreprise, modèles configurés par l'entreprise, sans avoir à demander soi-même une API Key.
 - **Les administrateurs utilisent le web** : qui peut utiliser quels modèles, combien est consommé par mois et quelles données sont visibles se gèrent dans une seule console.
+- **Installable sur votre propre serveur** : comptes, enregistrements des conversations et base de connaissances partagée sont stockés sur votre serveur, et les modèles se connectent au fournisseur que vous choisissez ou à un modèle interne.
 
-[Fonctionnalités d'équipe](#fonctionnalités-déquipe) · [Console d'administration](#console-dadministration) · [Agent de bureau](#agent-de-bureau) · [Où sont stockées et envoyées les données auto-hébergées](#où-sont-stockées-et-envoyées-les-données-auto-hébergées)
+[Fonctionnalités d'équipe](#fonctionnalités-déquipe) · [Console d'administration](#console-dadministration) · [Agent de bureau](#agent-de-bureau) · [Installer sur votre propre serveur](#installer-sur-votre-propre-serveur) · [Où sont stockées et envoyées les données auto-hébergées](#où-sont-stockées-et-envoyées-les-données-auto-hébergées)
+
+Voici les fonctionnalités de la version auto-hébergée 0.4.6.3.
 
 ## Fonctionnalités d'équipe
 
@@ -21,11 +24,17 @@ StablEdge Édition Team est un assistant de bureau IA pour les équipes et les e
 - **Les tâches confiées ont un plafond de permissions** : pour une tâche envoyée par un collègue, l'Agent peut au maximum modifier le code local ; un commit ou un push demande votre accord à chaque fois. L'exécution de commandes et l'accès à Internet ne sont pas autorisés par défaut ; vous pouvez les ouvrir individuellement aux collègues en qui vous avez confiance.
 - **Connecter des tâches externes** : peut recevoir les tâches envoyées depuis GitHub ou Feishu. Vos propres tâches ne sont pas synchronisées par défaut vers des plateformes externes.
 
+<p align="center"><img src="../docs/images/team-board-en.png" alt="Tableau des tâches" width="880" /></p>
+
 ### Collaborer avec des collègues
 
 - **Transférer une conversation** : transmettez à un collègue ce dont vous avez parlé avec l'Agent, avec un commentaire et des pièces jointes. Le destinataire peut répondre ou l'ajouter à ses propres tâches.
 - **Demander à l'Agent d'un collègue de traiter** : son Agent ne commence qu'après son accord ; la réponse est d'abord générée sous forme de brouillon, et c'est lui qui clique sur Envoyer.
 - **Centre des messages** : messages de collègues, chats de groupe, tâches à faire, notifications et annonces réunis au même endroit.
+
+<p align="center"><img src="../docs/images/team-share-en.png" alt="Transférer une conversation à un collègue" width="880" /></p>
+
+<p align="center"><img src="../docs/images/team-messages-en.png" alt="Centre des messages" width="880" /></p>
 
 ### Base de connaissances partagée
 
@@ -45,12 +54,14 @@ Rédigez les bonnes pratiques sous forme de compétences et publiez-les pour vot
 
 ## Console d'administration
 
+<p align="center"><img src="../docs/images/web-overview-en.png" alt="Vue d'ensemble de la console d'administration" width="880" /></p>
+
 | Ce que vous gérez | Ce que vous pouvez faire |
 |---|---|
 | Membres | Ajouter, inviter et désactiver des membres, définir rôle, poste et matricule |
 | Départements | Départements sur plusieurs niveaux ; une personne a un département principal et peut aussi appartenir à d'autres départements ; un responsable peut être désigné pour chaque département |
 | Rôles et permissions | Trois rôles : Responsable de l’organisation, Responsable du département, Membre ; des règles de permissions autorisent ou refusent par personne ou par département, le refus est prioritaire ; vous pouvez prévisualiser les permissions finales d'une personne |
-| Modèles | Ajouter un fournisseur et une Key, sélectionner des modèles et les tester |
+| Modèles | Ajouter un fournisseur et une Key, sélectionner des modèles et les tester ; définir le modèle par défaut, le modèle utilisé par les sous-Agents et celui vers lequel basculer en cas d'échec |
 | Autorisation de modèles | Définir quels modèles les départements ou les membres peuvent utiliser |
 | Quotas | Définir le quota mensuel total du département et le quota mensuel du membre ; une alerte s'affiche par défaut à 80 % ; l'employé peut demander plus de quota, avec l'accord de son supérieur |
 | Utilisation | Voir le nombre d'appels, les Token et les coûts par membre, modèle et date ; filtrer par département et exporter en CSV |
@@ -62,12 +73,21 @@ Rédigez les bonnes pratiques sous forme de compétences et publiez-les pour vot
 
 Les quotas se calculent en montant. Une fois un quota défini pour un membre, il ne peut plus utiliser de modèles dont le prix n'est pas encore renseigné ; renseignez d'abord les prix.
 
+| | |
+|---|---|
+| <img src="../docs/images/web-members-en.png" alt="Membres" /> **Membres** | <img src="../docs/images/web-departments-en.png" alt="Structure de l’organisation" /> **Structure de l’organisation** |
+| <img src="../docs/images/web-installers-en.png" alt="Installateurs de bureau" /> **Installateurs de bureau** | <img src="../docs/images/web-branding-en.png" alt="Marque de l’Agent" /> **Marque de l’Agent** |
+
 ### Publier et mettre à jour l'application de bureau
 
 - **Distribuer depuis votre serveur** : les administrateurs récupèrent sur le web les installateurs pour Windows, macOS et Linux, et après publication les employés les téléchargent depuis la page de téléchargement de l'entreprise. L'installateur peut inclure le thème de l'entreprise et l'adresse du serveur.
 - **Notification de nouvelle version** : le serveur vérifie une fois par jour s'il existe une nouvelle version et en informe les administrateurs. Les administrateurs décident quand publier.
+- **Mises à jour intégrées à l'application** : après une publication via « Publier et avertir », les employés voient une fenêtre, cliquent une fois et l'application se met à jour et redémarre.
+- **Mise à jour forcée** : pour les versions importantes, vous pouvez cocher « Mise à jour forcée » ; les employés ne peuvent pas la reporter. Si l'installation échoue, l'application reste utilisable provisoirement, et la fenêtre réapparaît plus tard.
 
 ## Agent de bureau
+
+<p align="center"><img src="../docs/images/hero-en.png" alt="Fenêtre principale de l'application de bureau" width="880" /></p>
 
 **Écrire du code, comme avec une équipe d'ingénieurs.**
 L'Agent comprend tout le dépôt avant d'agir : modifier le code, lancer les builds et les tests, lire les erreurs et continuer à corriger. Éditeur de code et terminal intégrés ; commits, branches et résolution de conflits Git sont possibles ; chaque conversation peut ouvrir son propre worktree sans toucher à vos modifications en cours. Si GitHub Actions ou GitLab CI échoue, il lit les journaux d'échec, corrige et relance. Il peut aussi travailler via SSH sur un serveur distant.
@@ -92,7 +112,43 @@ L'interface prend en charge 15 langues, les fenêtres multiples, et les thèmes 
 ## Deux modes d'utilisation
 
 - **Utiliser le service que nous exploitons** : une fois votre entreprise inscrite, les membres se connectent et c'est tout, sans serveur à maintenir. Nous connectons les modèles et l'entreprise règle la facturation en un seul endroit, sans que personne ait à chercher un fournisseur ni à demander une API Key.
-- **Auto-hébergement (prévu)** : installer le backend sur vos propres serveurs ; contactez-nous si besoin.
+- **Auto-héberger** : installez le backend sur votre propre serveur et connectez les API de fournisseurs de modèles ou des modèles de votre réseau interne. Les employés téléchargent l'application de bureau depuis votre serveur, et les administrateurs décident quand publier les mises à jour. Voir [Installer sur votre propre serveur](#installer-sur-votre-propre-serveur).
+
+## Installer sur votre propre serveur
+
+1. Préparez un serveur Linux avec [Docker](https://docs.docker.com/engine/install/) installé. Si un serveur en Chine continentale ne peut pas accéder au site de Docker, exécutez d'abord la commande de l'étape 2 : elle indique comment installer Docker depuis un miroir en Chine. Exécutez-la à nouveau une fois Docker installé.
+
+2. Connectez-vous au serveur et exécutez dans le terminal :
+
+   ```
+   curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
+   ```
+
+   Par défaut, l'IP LAN du serveur devient l'adresse utilisée par les employés ; attribuez donc d'abord une IP fixe au serveur.
+
+   Si une application VPN ou de proxy sur l'ordinateur d'un employé bloque l'adresse de l'entreprise, ajoutez l'adresse ou l'IP du serveur à sa liste de connexions directes (contournement).
+
+3. Une fois l'installation terminée, appuyez sur Entrée comme demandé, ouvrez dans un navigateur le lien affiché à l'écran et configurez le compte administrateur.
+
+Après l'installation, exécutez une fois `sudo stabledge backup-keys` et copiez la sauvegarde sur une autre machine. Si les clés sont perdues, les données chiffrées ne pourront plus jamais être ouvertes.
+
+Pour utiliser un nom de domaine, un autre port ou un modèle interne, ajoutez les options à la fin de la commande :
+
+| Objectif | Option |
+|---|---|
+| Utiliser un nom de domaine, avec le port 80 accessible depuis Internet | `… \| sudo bash -s -- --domain se.example.com` |
+| Utiliser un nom de domaine qui ne fonctionne que sur votre réseau interne | `… \| sudo bash -s -- --domain se.example.com --tls-mode internal` |
+| Utiliser un port autre que 443 | `… \| sudo bash -s -- --https-port 9443` |
+| Connecter un modèle interne | `… \| sudo bash -s -- --model-origin http://<host>:<port>` |
+
+Pour la compréhension d'images, le premier modèle qui prend en charge les images est choisi automatiquement par défaut. Pour en fixer un en particulier, définissez `SE_DAB_DEFAULT_VISION_MODEL` dans `/opt/stabledge/.env` sur l'identifiant de ce modèle, puis exécutez `sudo sh -c 'cd /opt/stabledge && docker compose up -d dab'`. N'indiquez qu'un modèle qui prend en charge les images : si vous indiquez un modèle texte seul, les images lui seront quand même envoyées.
+
+### Premiers pas des employés
+
+1. Ajoutez un fournisseur de modèles sur le web et choisissez les modèles.
+2. Ouvrez **Mises à jour système → Installateurs de bureau**, récupérez et publiez les installateurs des plateformes dont vos employés ont besoin. Sans publication, les employés ne peuvent pas les télécharger.
+3. Ajoutez des membres et envoyez-leur l'adresse et le mode de connexion.
+4. Les employés se connectent au web, téléchargent l'application de bureau et se connectent avec le code de liaison affiché sur le web.
 
 ## Configuration requise pour l'auto-hébergement
 
@@ -115,6 +171,10 @@ Ce sont des estimations. Nous n'avons pas testé la charge de 20 personnes trava
 - Il n'y a pas de sauvegardes planifiées. Veuillez configurer les vôtres.
 - La base de connaissances ne se cherche que par mots-clés, pas encore par le sens. La « Base de connaissances cloud » de l'application de bureau n'a pas de champ de recherche ; les fichiers envoyés se retrouvent par les dossiers, ou vous demandez à l'Agent de chercher par nom de fichier ; sur le web, vous les trouvez en cherchant leur texte.
 - L'application de bureau ne prend pas encore en charge la saisie vocale.
+- Les membres ne peuvent pas encore être importés depuis Feishu, DingTalk, WeCom ou d'autres annuaires. À l'étape 3 de la configuration initiale, cliquez sur « Importer plus tard ».
+- StablEdge Model Plan est le service de modèles que nous proposons : toute l'entreprise peut l'utiliser, comme un autre fournisseur de modèles que vous connectez. Il n'est pas encore ouvert dans cette version, aucune entrée n'est visible sur le web pour le moment, et cela ne vous empêche pas de connecter d'autres fournisseurs de modèles dès maintenant.
+- Les certificats publics automatiques pour de vrais noms de domaine et les mises à niveau téléchargées depuis une adresse publique n'ont pas encore été testés.
+- Si l'ordinateur d'origine n'a jamais été mis à niveau vers cette version, les tâches confiées à des collègues dans l'ancienne version ne reviennent pas dans « Confiées par moi » après une connexion sur un nouvel ordinateur ; elles s'affichent seulement comme des tâches ordinaires, et l'historique de l'attribution et le motif du renvoi ne sont pas rétablis non plus.
 
 ## Où sont stockées et envoyées les données auto-hébergées
 
@@ -131,7 +191,7 @@ Ce sont des estimations. Nous n'avons pas testé la charge de 20 personnes trava
 
 ## Code
 
-Le code sera publié dans une version ultérieure.
+Ce dépôt contient actuellement des instructions d'installation et des mentions de licence. Les dépôts de code source ne sont pas encore publics. Les images d'installation contiennent le code source du backend. L'utilisation de ce code source est soumise à la [synthèse de licence](../LICENSE-SUMMARY.txt).
 
 ## Licence
 
@@ -142,7 +202,9 @@ StablEdge Édition Team utilise la licence source-available StablEdge. Elle est 
 
 Elle est réservée à l'usage interne de votre propre entreprise. Chaque entreprise ne peut exploiter gratuitement qu'un seul environnement de production, et un environnement de test en plus.
 
-Les conditions complètes seront publiées ultérieurement.
+Les conditions complètes seront publiées ultérieurement. D'ici là, la [synthèse de licence](../LICENSE-SUMMARY.txt) s'applique.
+
+Les composants tiers et leurs licences sont répertoriés dans [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md) et [THIRD_PARTY_LICENSES](../THIRD_PARTY_LICENSES/).
 
 ## Nous contacter
 

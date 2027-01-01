@@ -1,0 +1,59 @@
+StablEdge Team License Summary
+
+Copyright (c) 2026 Hangzhou Wainao Zhineng Technology Co., Ltd
+(杭州外脑知能科技有限公司). All rights reserved.
+
+You may install and run this software for your own company's internal use.
+
+It is free only if you meet both conditions:
+  - no more than 50 active accounts; and
+  - annual revenue of no more than US$2 million.
+An active account is one that signed in or used a model in the last 30 days.
+Each company may run only one production environment for free, plus one test
+environment.
+If you exceed either limit, contact support@stabledge.com for a commercial
+license.
+
+You may not:
+  - resell this software;
+  - offer it to third parties as a service;
+  - remove copyright, trademark, license or attribution notices.
+
+Third-party components are covered by their own licenses. Nothing on this page
+limits your rights under those licenses. License texts in this image are in
+/usr/share/licenses/stabledge/. The full list is at
+https://github.com/StablEdge/StablEdge-Team/blob/main/THIRD_PARTY_NOTICES.md
+
+To the extent permitted by law, this software is provided "as is", without
+warranty of any kind.
+
+The full license terms will be published later and will then take precedence
+over this page. The Chinese text prevails.
+
+------------------------------------------------------------------------------
+
+StablEdge 团队版许可说明
+
+版权所有 (c) 2026 杭州外脑知能科技有限公司。保留一切权利。
+
+你可以安装和运行本软件，供自己公司内部使用。
+
+同时满足下面两条，才可以免费使用：
+  - 活跃账号不超过 50 个；
+  - 年收入不超过 200 万美元。
+活跃账号指最近 30 天登录过或用过模型的账号。
+每家公司只能免费运行一套正式环境，另可运行一套测试环境。
+超出任何一条，请联系 support@stabledge.com 取得商业授权。
+
+你不得：
+  - 转售本软件；
+  - 把本软件作为服务提供给第三方；
+  - 去除版权、商标、许可和署名声明。
+
+第三方组件按各自的许可授权，本说明不限制你依这些许可享有的权利。本镜像里的许可
+原文在 /usr/share/licenses/stabledge/，完整清单见
+https://github.com/StablEdge/StablEdge-Team/blob/main/THIRD_PARTY_NOTICES.md
+
+在法律允许的范围内，本软件按现状提供，不附带任何担保。
+
+正式条款将在以后发布，发布后以正式条款为准。中英文不一致时，以中文为准。

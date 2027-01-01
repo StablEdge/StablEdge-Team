@@ -8,8 +8,11 @@ StablEdge Edisi Pasukan ialah pembantu desktop AI untuk pasukan dan perusahaan, 
 
 - **Pekerja menggunakan aplikasi desktop**: menyokong Windows, macOS dan Linux, log masuk dengan akaun syarikat. Model disediakan oleh syarikat, jadi tiada siapa perlu memohon API Key sendiri.
 - **Pentadbir menggunakan web**: siapa boleh menggunakan model yang mana, berapa banyak digunakan setiap bulan dan data apa yang boleh dilihat, semuanya diurus dalam satu konsol.
+- **Boleh dipasang pada pelayan anda sendiri**: akaun, rekod perbualan dan pangkalan pengetahuan dikongsi disimpan pada pelayan anda; model disambungkan kepada penyedia pilihan anda atau model dalam rangkaian dalaman anda.
 
-[Ciri pasukan](#ciri-pasukan) · [Konsol pentadbir](#konsol-pentadbir) · [Agent desktop](#agent-desktop) · [Maklumat data](#di-mana-data-hos-sendiri-disimpan-dan-ke-mana-ia-dihantar)
+[Ciri pasukan](#ciri-pasukan) · [Konsol pentadbir](#konsol-pentadbir) · [Agent desktop](#agent-desktop) · [Pasang pada pelayan anda sendiri](#pasang-pada-pelayan-anda-sendiri) · [Maklumat data](#di-mana-data-hos-sendiri-disimpan-dan-ke-mana-ia-dihantar)
+
+Di bawah ini ialah ciri StablEdge versi hos sendiri 0.4.6.3.
 
 ## Ciri pasukan
 
@@ -21,11 +24,17 @@ StablEdge Edisi Pasukan ialah pembantu desktop AI untuk pasukan dan perusahaan, 
 - **Tugasan yang diberi mempunyai had kebenaran**: bagi tugasan yang diberi oleh rakan sekerja, Agent paling banyak hanya boleh mengubah kod pada mesin ini; commit atau push memerlukan kelulusan anda setiap kali. Menjalankan arahan dan mengakses rangkaian tidak dibenarkan secara lalai, tetapi anda boleh membukanya secara berasingan untuk rakan sekerja yang anda percayai.
 - **Sambung tugasan luaran**: boleh menerima tugasan daripada GitHub dan Feishu. Tugasan anda sendiri secara lalai tidak disegerakkan ke platform luaran.
 
+<p align="center"><img src="../docs/images/team-board-en.png" alt="Papan tugasan" width="880" /></p>
+
 ### Bekerjasama dengan rakan sekerja
 
 - **Majukan perbualan**: hantar kandungan perbualan dengan Agent kepada rakan sekerja, dengan nota dan lampiran. Penerima boleh membalas, atau menambahnya ke dalam senarai tugasan sendiri.
 - **Minta Agent rakan sekerja mengendalikannya**: selepas penerima bersetuju, barulah Agent beliau mula bekerja; balasan dijana dahulu sebagai draf dan penerima sendiri yang menekan butang hantar.
 - **Pusat mesej**: mesej rakan sekerja, sembang kumpulan, senarai tugasan, pemberitahuan dan pengumuman dikumpulkan di satu tempat.
+
+<p align="center"><img src="../docs/images/team-share-en.png" alt="Majukan perbualan kepada rakan sekerja" width="880" /></p>
+
+<p align="center"><img src="../docs/images/team-messages-en.png" alt="Pusat mesej" width="880" /></p>
 
 ### Pangkalan pengetahuan dikongsi
 
@@ -45,12 +54,14 @@ Tuliskan cara kerja yang berguna sebagai Kemahiran dan terbitkan kepada jabatan 
 
 ## Konsol pentadbir
 
+<p align="center"><img src="../docs/images/web-overview-en.png" alt="Gambaran keseluruhan konsol pentadbir" width="880" /></p>
+
 | Apa yang ingin diurus | Apa yang boleh dilakukan |
 |---|---|
 | Ahli | Tambah, jemput dan nyahaktif ahli, serta tetapkan peranan, jawatan dan nombor pekerja |
 | Jabatan | Jabatan berbilang peringkat; setiap orang mempunyai satu jabatan utama dan boleh memegang jawatan di jabatan lain; setiap jabatan boleh mempunyai ketua |
 | Peranan dan kebenaran | Tiga peranan: Pemilik organisasi, Ketua jabatan dan Ahli; kemudian gunakan dasar kebenaran untuk membenarkan atau menolak mengikut orang atau jabatan, dengan penolakan diutamakan; anda boleh pratonton kebenaran akhir seseorang |
-| Model | Tambah penyedia dan Key, pilih model dan uji |
+| Model | Tambah penyedia dan Key, pilih model dan uji; tetapkan model lalai, model untuk sub-Agent dan model gantian jika gagal |
 | Akses model | Tetapkan model yang boleh digunakan mengikut jabatan atau ahli |
 | Kuota | Tetapkan jumlah kuota bulanan jabatan dan kuota bulanan ahli; secara lalai, beri peringatan apabila mencapai 80%; pekerja boleh memohon kenaikan kuota dengan kelulusan pihak atasan |
 | Penggunaan | Lihat bilangan panggilan, Token dan kos mengikut ahli, model dan tarikh; boleh ditapis mengikut jabatan dan dieksport ke CSV |
@@ -62,12 +73,21 @@ Tuliskan cara kerja yang berguna sebagai Kemahiran dan terbitkan kepada jabatan 
 
 Kuota dikira dalam bentuk wang. Setelah kuota ditetapkan untuk seorang ahli, dia tidak boleh menggunakan model yang harganya belum ditetapkan; sila isi harga terlebih dahulu.
 
+| | |
+|---|---|
+| <img src="../docs/images/web-members-en.png" alt="Ahli" /> **Ahli** | <img src="../docs/images/web-departments-en.png" alt="Struktur organisasi" /> **Struktur organisasi** |
+| <img src="../docs/images/web-installers-en.png" alt="Pemasang desktop" /> **Pemasang desktop** | <img src="../docs/images/web-branding-en.png" alt="Jenama Agent" /> **Jenama Agent** |
+
 ### Terbit dan kemas kini aplikasi desktop
 
 - **Dihantar dari pelayan anda**: pentadbir mendapatkan pemasang Windows, macOS dan Linux di web; selepas diterbitkan, pekerja memuat turunnya dari halaman muat turun syarikat sendiri. Pemasang boleh membawa tema syarikat dan alamat pelayan.
 - **Pemberitahuan versi baharu**: pelayan menyemak versi baharu sekali sehari dan memberitahu pentadbir apabila ada versi baharu. Pentadbir menentukan bila ia diterbitkan.
+- **Kemas kini dalam aplikasi**: selepas diterbitkan dengan "Terbitkan dan beritahu", pekerja melihat kotak dialog dan menekan sekali untuk mengemas kini dan memulakan semula.
+- **Kemas kini paksa**: untuk versi penting, tandakan "Kemas kini paksa"; pekerja tidak boleh menangguhkannya. Jika pemasangan gagal, ia boleh terus digunakan buat sementara, dan akan muncul lagi kemudian.
 
 ## Agent desktop
+
+<p align="center"><img src="../docs/images/hero-en.png" alt="Tetingkap utama aplikasi desktop" width="880" /></p>
 
 **Menulis kod seperti mempunyai pasukan kejuruteraan.**
 Agent membaca keseluruhan repositori dahulu sebelum bertindak: mengubah kod, menjalankan binaan dan ujian, membaca ralat dan terus membaikinya. Ia dilengkapi editor kod dan terminal terbina dalam; commit Git, cawangan dan penyelesaian konflik semuanya boleh dilakukan; setiap perbualan boleh membuka worktree sendiri tanpa mengusik perubahan anda. Apabila GitHub Actions atau GitLab CI gagal, ia boleh membaca log kegagalan, membaiki dan menjalankan semula. Ia juga boleh bekerja pada pelayan jauh melalui SSH.
@@ -92,7 +112,43 @@ Antara muka menyokong 15 bahasa, berbilang tetingkap, serta tema cerah dan gelap
 ## Dua cara penggunaan
 
 - **Guna perkhidmatan yang kami kendalikan**: selepas syarikat anda berdaftar, ahli hanya perlu log masuk dan tiada pelayan untuk diselenggara. Kami sambungkan model dan syarikat menjelaskan bil di satu tempat, jadi tiada siapa perlu mencari penyedia atau memohon API Key.
-- **Pasang sendiri (dalam perancangan)**: letakkan bahagian belakang pada pelayan anda sendiri; hubungi kami jika perlu.
+- **Hos sendiri**: pasang bahagian belakang pada pelayan anda sendiri dan sambungkan API penyedia model atau model dalam rangkaian dalaman anda. Pekerja memuat turun aplikasi desktop dari pelayan anda, dan pentadbir menentukan bila kemas kini diterbitkan. Lihat [Pasang pada pelayan anda sendiri](#pasang-pada-pelayan-anda-sendiri).
+
+## Pasang pada pelayan anda sendiri
+
+1. Sediakan pelayan Linux dengan [Docker](https://docs.docker.com/engine/install/) dipasang. Jika pelayan di tanah besar China tidak dapat mencapai laman web Docker, jalankan dahulu arahan dalam langkah 2: ia mencetak cara memasang Docker daripada cermin di China. Selepas Docker dipasang, jalankan sekali lagi.
+
+2. Log masuk ke pelayan dan jalankan dalam terminal:
+
+   ```
+   curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
+   ```
+
+   Secara lalai, IP LAN pelayan menjadi alamat yang digunakan oleh pekerja, jadi tetapkan IP tetap untuk pelayan terlebih dahulu.
+
+   Jika aplikasi VPN atau proksi pada komputer pekerja menghalang alamat syarikat, tambahkan alamat atau IP pelayan ke senarai sambungan terus (bypass) aplikasi itu.
+
+3. Setelah selesai, tekan Enter seperti yang diminta, buka pautan yang dipaparkan pada skrin dalam pelayar dan sediakan akaun pentadbir.
+
+Selepas memasang, jalankan `sudo stabledge backup-keys` sekali dan salin sandaran ke mesin lain. Jika kunci hilang, data yang disulitkan tidak akan dapat dibuka lagi.
+
+Untuk menggunakan nama domain, port lain atau model dalaman, tambahkan pilihan di hujung arahan:
+
+| Apa yang ingin dibuat | Pilihan |
+|---|---|
+| Guna nama domain, port 80 boleh diakses dari internet | `… \| sudo bash -s -- --domain se.example.com` |
+| Guna nama domain yang hanya berfungsi pada rangkaian dalaman | `… \| sudo bash -s -- --domain se.example.com --tls-mode internal` |
+| Guna port selain 443 | `… \| sudo bash -s -- --https-port 9443` |
+| Sambung model dalaman | `… \| sudo bash -s -- --model-origin http://<host>:<port>` |
+
+Pemahaman imej secara lalai memilih model pertama yang menyokong imej secara automatik. Untuk menetapkan satu model tertentu, tetapkan `SE_DAB_DEFAULT_VISION_MODEL` kepada ID modelnya dalam `/opt/stabledge/.env`, kemudian jalankan `sudo sh -c 'cd /opt/stabledge && docker compose up -d dab'`. Isikan hanya model yang menyokong imej: jika diisi dengan model teks sahaja, imej tetap akan dihantar kepadanya.
+
+### Membantu pekerja bermula
+
+1. Tambah penyedia model di web dan pilih model.
+2. Buka **Kemas kini sistem → Pemasang desktop**, dapatkan dan terbitkan pemasang untuk platform yang hendak digunakan pekerja. Jika tidak diterbitkan, pekerja tidak dapat memuat turunnya.
+3. Tambah ahli dan hantar URL serta kaedah log masuk kepada mereka.
+4. Pekerja log masuk ke web, memuat turun aplikasi desktop, kemudian log masuk dengan kod sambungan di web.
 
 ## Keperluan untuk hos sendiri
 
@@ -115,6 +171,10 @@ Ini anggaran. Kami belum menjalankan ujian beban dengan 20 orang bekerja serenta
 - Tiada sandaran berjadual. Sila sediakan sendiri.
 - Pangkalan pengetahuan hanya boleh dicari mengikut kata kunci, belum boleh dicari mengikut maksud. "Pangkalan pengetahuan awan" pada aplikasi desktop tiada kotak carian; fail yang dimuat naik perlu dicari mengikut direktori, atau minta Agent mencarinya mengikut nama fail; di web, ia boleh dicari melalui teks di dalamnya.
 - Aplikasi desktop belum menyokong input suara.
+- Ahli belum boleh diimport daripada Feishu, DingTalk, WeCom atau direktori lain. Dalam langkah 3 persediaan awal, klik "Import kemudian".
+- StablEdge Model Plan ialah perkhidmatan model yang kami sediakan, boleh digunakan oleh seluruh syarikat, sama seperti menyambungkan penyedia model lain. Perkhidmatan ini belum dibuka dalam versi ini; buat masa ini tiada pintu masuk di web, dan ini tidak menjejaskan anda untuk terus menyambungkan penyedia model lain sekarang.
+- Sijil awam automatik untuk nama domain sebenar, dan naik taraf yang dimuat turun daripada alamat awam, belum diuji.
+- Jika komputer asal tidak pernah dinaik taraf kepada versi ini, tugasan yang diberikan kepada rakan sekerja dalam versi lama tidak kembali ke "Diberikan oleh saya" selepas log masuk pada komputer baharu; ia hanya dipaparkan sebagai tugasan biasa, dan rekod pemberian serta sebab pemulangan juga tidak dipulihkan.
 
 ## Di mana data hos sendiri disimpan dan ke mana ia dihantar
 
@@ -131,7 +191,7 @@ Ini anggaran. Kami belum menjalankan ujian beban dengan 20 orang bekerja serenta
 
 ## Kod
 
-Kod akan diterbitkan dalam versi akan datang.
+Repositori ini sekarang mengandungi arahan pemasangan dan notis lesen. Repositori kod sumber belum awam. Imej pemasangan mengandungi kod sumber bahagian belakang, dan penggunaannya tertakluk kepada [ringkasan lesen](../LICENSE-SUMMARY.txt).
 
 ## Lesen
 
@@ -142,7 +202,9 @@ StablEdge Edisi Pasukan menggunakan lesen StablEdge kod sumber tersedia. Percuma
 
 Untuk kegunaan dalaman syarikat anda sendiri sahaja. Setiap syarikat hanya boleh menjalankan satu persekitaran pengeluaran secara percuma, dan tambahan satu persekitaran ujian.
 
-Terma penuh akan diterbitkan kemudian.
+Terma penuh akan diterbitkan kemudian. Sehingga itu, [ringkasan lesen](../LICENSE-SUMMARY.txt) terpakai.
+
+Komponen pihak ketiga dan lesennya disenaraikan dalam [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md) dan [THIRD_PARTY_LICENSES](../THIRD_PARTY_LICENSES/).
 
 ## Hubungi kami
 

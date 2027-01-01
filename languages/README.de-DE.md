@@ -8,8 +8,11 @@ StablEdge Team-Edition ist ein KI-Desktop-Assistent für Teams und Unternehmen, 
 
 - **Mitarbeitende nutzen die Desktop-App**: unterstützt Windows, macOS und Linux; Anmeldung mit dem Firmenkonto, und die Modelle richtet das Unternehmen zentral ein, ohne dass jemand selbst einen API Key beantragen muss.
 - **Administratoren nutzen das Web**: wer welche Modelle nutzen darf, wie viel pro Monat verbraucht wird und wer welche Daten sehen darf, wird in einer Oberfläche verwaltet.
+- **Läuft auf deinem eigenen Server**: Konten, Gesprächsaufzeichnungen und die gemeinsame Wissensdatenbank liegen auf deinem Server, und die Modelle kommen vom Anbieter deiner Wahl oder aus deinem internen Netzwerk.
 
-[Teamfunktionen](#teamfunktionen) · [Admin-Konsole](#admin-konsole) · [Desktop-Agent](#desktop-agent) · [Wo selbst gehostete Daten gespeichert und wohin sie gesendet werden](#wo-selbst-gehostete-daten-gespeichert-und-wohin-sie-gesendet-werden)
+[Teamfunktionen](#teamfunktionen) · [Admin-Konsole](#admin-konsole) · [Desktop-Agent](#desktop-agent) · [Installation auf deinem eigenen Server](#installation-auf-deinem-eigenen-server) · [Wo selbst gehostete Daten gespeichert und wohin sie gesendet werden](#wo-selbst-gehostete-daten-gespeichert-und-wohin-sie-gesendet-werden)
+
+Das Folgende beschreibt die Funktionen der selbst gehosteten Version 0.4.6.3.
 
 ## Teamfunktionen
 
@@ -21,11 +24,17 @@ StablEdge Team-Edition ist ein KI-Desktop-Assistent für Teams und Unternehmen, 
 - **Delegierte Aufgaben haben eine Berechtigungsobergrenze**: Bei Aufgaben, die Kollegen dir schicken, darf der Agent höchstens Code auf dem lokalen Rechner ändern; Commits oder Pushes brauchen jedes Mal deine Freigabe. Ob er Befehle ausführen und aufs Internet zugreifen darf, ist standardmäßig nicht erlaubt; für Kollegen, denen du vertraust, kannst du es einzeln freigeben.
 - **Externe Aufgaben anbinden**: Aufgaben von GitHub oder Feishu können empfangen werden. Eigene Aufgaben werden standardmäßig nicht an externe Plattformen synchronisiert.
 
+<p align="center"><img src="../docs/images/team-board-en.png" alt="Aufgaben-Board" width="880" /></p>
+
 ### Mit Kollegen zusammenarbeiten
 
 - **Unterhaltung weiterleiten**: Inhalte aus dem Gespräch mit dem Agent an Kollegen weiterleiten, mit Nachricht und Anhängen. Der Empfänger kann antworten oder den Eintrag zu seinen eigenen To-dos hinzufügen.
 - **Den Agent eines Kollegen um Hilfe bitten**: erst nach seiner Zustimmung macht sein Agent sich an die Arbeit; die Antwort entsteht zuerst als Entwurf, und er selbst klickt auf Senden.
 - **Nachrichtenzentrale**: Nachrichten von Kollegen, Gruppenchats, To-dos, Benachrichtigungen und Ankündigungen an einem Ort.
+
+<p align="center"><img src="../docs/images/team-share-en.png" alt="Unterhaltung an Kollegen weiterleiten" width="880" /></p>
+
+<p align="center"><img src="../docs/images/team-messages-en.png" alt="Nachrichtenzentrale" width="880" /></p>
 
 ### Gemeinsame Wissensdatenbank
 
@@ -45,12 +54,14 @@ Gute Vorgehensweisen werden als Fähigkeiten festgehalten und für die eigene Ab
 
 ## Admin-Konsole
 
+<p align="center"><img src="../docs/images/web-overview-en.png" alt="Überblick über die Admin-Konsole" width="880" /></p>
+
 | Was du verwalten willst | Was du tun kannst |
 |---|---|
 | Mitglieder | Mitglieder hinzufügen, einladen und deaktivieren, Rolle, Position und Personalnummer festlegen |
 | Abteilungen | Mehrstufige Abteilungen; jede Person hat eine Hauptabteilung und kann zusätzlich weiteren Abteilungen angehören; für jede Abteilung lässt sich eine Leitung festlegen |
 | Rollen und Berechtigungen | Drei Rollen: Verantwortlicher der Organisation, Abteilungsleitung, Mitglied; über Berechtigungsrichtlinien wird für Personen oder Abteilungen erlaubt oder verweigert, eine Verweigerung hat Vorrang; du kannst eine Vorschau sehen, welche Berechtigungen eine Person am Ende hat |
-| Modelle | Anbieter und Key hinzufügen, Modelle auswählen und testen |
+| Modelle | Anbieter und Key hinzufügen, Modelle auswählen und testen; Standardmodell, Modell für Sub-Agents und das Ersatzmodell bei Fehlern festlegen |
 | Modellautorisierung | Festlegen, welche Modelle Abteilungen oder Mitglieder nutzen dürfen |
 | Kontingente | Monatskontingent für die Abteilung und monatliches Kontingent für Mitglieder festlegen; standardmäßig wird bei 80 % erinnert; Mitarbeitende können mehr Kontingent beantragen, die übergeordnete Stelle genehmigt es |
 | Nutzung | Aufrufe, Token und Kosten nach Mitglied, Modell und Datum ansehen; nach Abteilung filtern und als CSV exportieren |
@@ -62,12 +73,21 @@ Gute Vorgehensweisen werden als Fähigkeiten festgehalten und für die eigene Ab
 
 Kontingente werden in Geld berechnet. Hat ein Mitglied ein Kontingent, kann es keine Modelle nutzen, für die noch kein Preis hinterlegt ist; trage die Preise also zuerst ein.
 
+| | |
+|---|---|
+| <img src="../docs/images/web-members-en.png" alt="Mitglieder" /> **Mitglieder** | <img src="../docs/images/web-departments-en.png" alt="Organisationsstruktur" /> **Organisationsstruktur** |
+| <img src="../docs/images/web-installers-en.png" alt="Desktop-Installationsprogramme" /> **Desktop-Installationsprogramme** | <img src="../docs/images/web-branding-en.png" alt="Agent-Branding" /> **Agent-Branding** |
+
 ### Desktop-App veröffentlichen und aktualisieren
 
 - **Von deinem Server verteilen**: Administratoren beziehen im Web die Installationsprogramme für Windows, macOS und Linux; nach der Veröffentlichung laden Mitarbeitende sie von der Downloadseite des Unternehmens. Die Installationsprogramme können Firmen-Thema und Serveradresse enthalten.
 - **Benachrichtigung über neue Versionen**: der Server prüft einmal am Tag auf neue Versionen und benachrichtigt die Administratoren, wenn es eine gibt. Wann veröffentlicht wird, entscheiden die Administratoren.
+- **In-App-Updates**: nach der Veröffentlichung mit „Veröffentlichen und benachrichtigen“ sehen Mitarbeitende ein Popup, klicken einmal und die App aktualisiert sich und startet neu.
+- **Erzwungenes Update**: bei wichtigen Versionen lässt sich „Erzwungenes Update“ ankreuzen; Mitarbeitende können es nicht aufschieben. Schlägt die Installation fehl, können sie vorübergehend weiterarbeiten, und der Hinweis erscheint später erneut.
 
 ## Desktop-Agent
+
+<p align="center"><img src="../docs/images/hero-en.png" alt="Hauptfenster der Desktop-App" width="880" /></p>
 
 **Code schreiben wie mit einem Engineering-Team.**
 Der Agent versteht das ganze Repository, bevor er loslegt: Code ändern, Builds und Tests laufen lassen, Fehler lesen und weiter reparieren. Eingebaute Code-Editor und Terminal; Git-Commits, Branches und Konfliktlösung sind möglich; jede Unterhaltung kann ihr eigenes worktree öffnen, ohne deine eigenen Änderungen anzufassen. Wenn GitHub Actions oder GitLab CI fehlschlagen, liest er die Fehlerprotokolle, behebt das Problem und startet neu. Er kann auch per SSH auf entfernten Servern arbeiten.
@@ -92,7 +112,43 @@ Die Oberfläche unterstützt 15 Sprachen, mehrere Fenster sowie ein helles und e
 ## Zwei Nutzungsarten
 
 - **Unseren Dienst nutzen**: Sobald dein Unternehmen freigeschaltet ist, melden sich Mitglieder einfach an, und es gibt keine Server zu warten. Wir verbinden die Modelle und das Unternehmen rechnet an einer Stelle ab, sodass niemand selbst einen Anbieter suchen oder einen API Key beantragen muss.
-- **Selbst hosten (geplant)**: das Backend auf deinem eigenen Server installieren; bei Bedarf kontaktiere uns.
+- **Selbst hosten**: Installiere das Backend auf deinem eigenen Server und binde APIs von Modellanbietern oder Modelle in deinem internen Netzwerk an. Mitarbeitende laden die Desktop-App von deinem Server herunter, und Administratoren entscheiden, wann Updates veröffentlicht werden. Siehe [Installation auf deinem eigenen Server](#installation-auf-deinem-eigenen-server).
+
+## Installation auf deinem eigenen Server
+
+1. Bereite einen Linux-Server mit installiertem [Docker](https://docs.docker.com/engine/install/) vor. Wenn ein Server in Festlandchina die Docker-Website nicht erreichen kann, führe zuerst den Befehl aus Schritt 2 aus: Er gibt aus, wie du Docker über einen Spiegel in China installierst. Führe den Befehl nach der Installation von Docker noch einmal aus.
+
+2. Melde dich auf dem Server an und führe im Terminal aus:
+
+   ```
+   curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
+   ```
+
+   Standardmäßig wird die LAN-IP des Servers zur Adresse, die Mitarbeitende nutzen; vergib dem Server also zuerst eine feste IP.
+
+   Wenn eine VPN- oder Proxy-App auf dem Computer eines Mitarbeitenden die Firmenadresse blockiert, trage die Adresse oder Server-IP in die Liste der direkten Verbindungen (Bypass) der App ein.
+
+3. Drücke nach Abschluss wie angezeigt die Eingabetaste, öffne den auf dem Bildschirm angezeigten Link im Browser und richte das Administratorkonto ein.
+
+Führe nach der Installation einmal `sudo stabledge backup-keys` aus und kopiere die Sicherung auf einen anderen Rechner. Wenn die Schlüssel verloren gehen, lassen sich verschlüsselte Daten nie wieder öffnen.
+
+Wenn du einen Domainnamen, einen anderen Port oder ein internes Modell nutzen möchtest, füge die Optionen am Ende des Befehls hinzu:
+
+| Ziel | Option |
+|---|---|
+| Domainnamen nutzen, Port 80 aus dem Internet erreichbar | `… \| sudo bash -s -- --domain se.example.com` |
+| Domainnamen nutzen, der nur im internen Netzwerk funktioniert | `… \| sudo bash -s -- --domain se.example.com --tls-mode internal` |
+| Einen anderen Port als 443 nutzen | `… \| sudo bash -s -- --https-port 9443` |
+| Ein internes Modell anbinden | `… \| sudo bash -s -- --model-origin http://<host>:<port>` |
+
+Für Bildverständnis wird standardmäßig automatisch das erste Modell gewählt, das Bilder unterstützt. Wenn du ein bestimmtes festlegen willst, setze in `/opt/stabledge/.env` den Wert von `SE_DAB_DEFAULT_VISION_MODEL` auf die Modell-ID und führe dann `sudo sh -c 'cd /opt/stabledge && docker compose up -d dab'` aus. Trage nur ein Modell mit Bildunterstützung ein: Trägst du ein reines Textmodell ein, werden Bilder trotzdem an es gesendet.
+
+### Mitarbeitende startklar machen
+
+1. Füge im Web einen Modellanbieter hinzu und wähle die Modelle aus.
+2. Öffne **Systemaktualisierungen → Desktop-Installationsprogramme**, hole die Installationsprogramme für die Plattformen, die Mitarbeitende brauchen, und veröffentliche sie. Ohne Veröffentlichung können Mitarbeitende sie nicht herunterladen.
+3. Füge Mitglieder hinzu und schicke ihnen die Adresse und die Anmeldeart.
+4. Mitarbeitende melden sich im Web an, laden die Desktop-App herunter und melden sich mit dem Verbindungscode aus dem Web an.
 
 ## Anforderungen an das Selbsthosting
 
@@ -115,6 +171,10 @@ Das sind Schätzwerte. Wir haben keine Lasttests mit 20 Personen durchgeführt, 
 - Es gibt keine geplanten Backups. Bitte richte eigene ein.
 - Die Wissensdatenbank lässt sich nur nach Stichworten durchsuchen, noch nicht nach Bedeutung. Die „Cloud-Wissensdatenbank“ in der Desktop-App hat kein Suchfeld; hochgeladene Dateien findest du über die Ordnerstruktur oder du lässt den Agent nach Dateinamen suchen; im Web findest du sie über den Text in der Datei.
 - Die Desktop-App unterstützt noch keine Spracheingabe.
+- Mitglieder können noch nicht aus Feishu, DingTalk, WeCom oder anderen Verzeichnissen importiert werden. Klicke in Schritt 3 der Ersteinrichtung auf „Später importieren“.
+- StablEdge Model Plan ist der Modelldienst, den wir anbieten: Das ganze Unternehmen kann ihn nutzen, wie einen anderen Modellanbieter, den du anbindest. In dieser Version ist er noch nicht freigeschaltet; im Web ist derzeit kein Einstieg sichtbar. Das ändert nichts daran, dass du jetzt andere Modellanbieter anbinden kannst.
+- Automatische öffentliche Zertifikate für echte Domainnamen und Upgrades, die von einer öffentlichen Adresse heruntergeladen werden, wurden noch nicht getestet.
+- Wenn der ursprüngliche Rechner nie auf diese Version aktualisiert wurde, erscheinen Aufgaben, die in der alten Version an Kollegen delegiert wurden, nach der Anmeldung auf einem neuen Rechner nicht wieder unter „Von mir vergeben“, sondern nur als normale Aufgaben; auch das Protokoll der Delegierung und der Grund der Rückgabe werden nicht wiederhergestellt.
 
 ## Wo selbst gehostete Daten gespeichert und wohin sie gesendet werden
 
@@ -131,7 +191,7 @@ Das sind Schätzwerte. Wir haben keine Lasttests mit 20 Personen durchgeführt, 
 
 ## Code
 
-Der Code wird in einer späteren Version veröffentlicht.
+Dieses Repository enthält derzeit Installationsanweisungen und Lizenzhinweise. Die Quellcode-Repositorys sind noch nicht öffentlich. Die Installationsimages enthalten den Quellcode des Backends. Dessen Nutzung unterliegt der [Lizenzübersicht](../LICENSE-SUMMARY.txt).
 
 ## Lizenz
 
@@ -142,7 +202,9 @@ StablEdge Team-Edition verwendet die StablEdge Source-available-Lizenz. Sie ist 
 
 Sie ist nur für die interne Nutzung in deinem eigenen Unternehmen bestimmt. Jedes Unternehmen darf kostenlos nur eine Produktionsumgebung betreiben; zusätzlich ist eine Testumgebung erlaubt.
 
-Die vollständigen Bedingungen werden später veröffentlicht.
+Die vollständigen Bedingungen werden später veröffentlicht. Bis dahin gilt die [Lizenzübersicht](../LICENSE-SUMMARY.txt).
+
+Drittanbieterkomponenten und ihre Lizenzen sind in [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md) und [THIRD_PARTY_LICENSES](../THIRD_PARTY_LICENSES/) aufgeführt.
 
 ## Kontakt
 

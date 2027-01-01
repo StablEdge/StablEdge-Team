@@ -8,8 +8,11 @@ StablEdge Edição Team é um assistente de desktop com IA para equipes e empres
 
 - **Funcionários usam o aplicativo de desktop**: compatível com Windows, macOS e Linux; fazem login com a conta da empresa e os modelos já vêm configurados pela empresa, sem precisar solicitar uma API Key.
 - **Administradores usam a web**: quem pode usar quais modelos, quanto gasta por mês e a quais dados tem acesso fica tudo em um único painel.
+- **Pode ser instalado no seu próprio servidor**: contas, históricos de conversa e a base de conhecimento compartilhada ficam no seu servidor, e os modelos se conectam ao provedor que você escolher ou a modelos da sua rede interna.
 
-[Recursos da equipe](#recursos-da-equipe) · [Painel de administração](#painel-de-administração) · [Agent para desktop](#agent-para-desktop) · [Onde ficam armazenados e para onde são enviados os dados da hospedagem própria](#onde-ficam-armazenados-e-para-onde-são-enviados-os-dados-da-hospedagem-própria)
+[Recursos da equipe](#recursos-da-equipe) · [Painel de administração](#painel-de-administração) · [Agent para desktop](#agent-para-desktop) · [Instalar no seu próprio servidor](#instalar-no-seu-próprio-servidor) · [Onde ficam armazenados e para onde são enviados os dados da hospedagem própria](#onde-ficam-armazenados-e-para-onde-são-enviados-os-dados-da-hospedagem-própria)
+
+O que segue descreve os recursos da versão auto-hospedada 0.4.6.3.
 
 ## Recursos da equipe
 
@@ -21,11 +24,17 @@ StablEdge Edição Team é um assistente de desktop com IA para equipes e empres
 - **Tarefas recebidas têm limite de permissões**: nas tarefas atribuídas por um colega, o Agent no máximo altera código deste computador; commit ou push exigem sua aprovação a cada vez. Executar comandos e acessar a Internet não é permitido por padrão; você pode liberar isso separadamente para colegas de confiança.
 - **Tarefas externas**: é possível receber tarefas do GitHub e do Feishu. Suas próprias tarefas não são sincronizadas por padrão com plataformas externas.
 
+<p align="center"><img src="../docs/images/team-board-en.png" alt="Quadro de tarefas" width="880" /></p>
+
 ### Colaborar com colegas
 
 - **Encaminhar conversas**: encaminhe a um colega o que você conversou com o Agent, com recado e anexos se quiser. A outra pessoa pode responder ou adicionar à própria lista de tarefas.
 - **Pedir ao Agent de um colega que resolva**: só depois que a pessoa aceita é que o Agent dela começa; a resposta é gerada primeiro como rascunho e ela mesma clica em enviar.
 - **Central de mensagens**: mensagens de colegas, chats em grupo, tarefas pendentes, notificações e avisos em um só lugar.
+
+<p align="center"><img src="../docs/images/team-share-en.png" alt="Encaminhar uma conversa a um colega" width="880" /></p>
+
+<p align="center"><img src="../docs/images/team-messages-en.png" alt="Central de mensagens" width="880" /></p>
 
 ### Base de conhecimento compartilhada
 
@@ -45,12 +54,14 @@ Documente as práticas que funcionam como habilidades e publique para o seu depa
 
 ## Painel de administração
 
+<p align="center"><img src="../docs/images/web-overview-en.png" alt="Visão geral do painel de administração" width="880" /></p>
+
 | O que você quer gerenciar | O que dá para fazer |
 |---|---|
 | Membros | Adicionar, convidar e desativar membros, definir função, cargo e matrícula |
 | Departamentos | Departamentos em vários níveis; uma pessoa tem um departamento principal e pode também atuar em outros; cada departamento pode ter um responsável |
 | Funções e permissões | Três funções: Responsável da organização, Responsável do departamento e Membro; além disso, políticas de permissão que permitem ou negam por pessoa ou departamento, com a negação tendo prioridade; dá para pré-visualizar quais permissões uma pessoa acaba tendo |
-| Modelos | Adicionar provedores e chaves, escolher modelos e testá-los |
+| Modelos | Adicionar provedores e chaves, escolher modelos e testá-los; definir o modelo padrão, o modelo dos sub-Agent e qual usar em caso de falha |
 | Acesso a modelos | Definir quais modelos cada departamento ou membro pode usar |
 | Cotas | Definir a cota mensal total do departamento e a cota mensal de cada membro; por padrão avisa ao chegar a 80%; os funcionários podem pedir aumento de cota, aprovado pelo superior |
 | Uso | Ver chamadas, Tokens e custo por membro, modelo e data; dá para filtrar por departamento e exportar CSV |
@@ -62,12 +73,21 @@ Documente as práticas que funcionam como habilidades e publique para o seu depa
 
 As cotas são calculadas em valor. Depois que uma cota é definida para um membro, ele não pode usar modelos cujo preço ainda não foi definido; preencha os preços primeiro.
 
+| | |
+|---|---|
+| <img src="../docs/images/web-members-en.png" alt="Membros" /> **Membros** | <img src="../docs/images/web-departments-en.png" alt="Estrutura organizacional" /> **Estrutura organizacional** |
+| <img src="../docs/images/web-installers-en.png" alt="Instaladores para desktop" /> **Instaladores para desktop** | <img src="../docs/images/web-branding-en.png" alt="Marca do Agent" /> **Marca do Agent** |
+
 ### Publicar e atualizar o aplicativo de desktop
 
 - **Distribuição a partir do seu servidor**: os administradores obtêm na web os instaladores para Windows, macOS e Linux e, depois de publicados, os funcionários baixam da página de downloads da própria empresa. Os instaladores podem incluir o tema da empresa e o endereço do servidor.
 - **Aviso de novas versões**: o servidor verifica uma vez por dia se há novas versões e, quando há, avisa os administradores. Cabe aos administradores decidir quando publicar.
+- **Atualização dentro do aplicativo**: ao publicar com “Publicar e notificar”, aparece um aviso para o funcionário e com um clique ele atualiza e reinicia.
+- **Atualização forçada**: em versões importantes é possível marcar “Atualização forçada” e o funcionário não pode adiar. Se a instalação falhar, ele pode continuar usando por um tempo; o aviso aparece de novo mais tarde.
 
 ## Agent para desktop
+
+<p align="center"><img src="../docs/images/hero-en.png" alt="Janela principal do aplicativo de desktop" width="880" /></p>
 
 **Escrever código como ter uma equipe de engenharia.**
 O Agent entende todo o repositório antes de agir: altera código, executa builds e testes, lê os erros e continua corrigindo. Inclui editor de código e terminal; faz commit, branch e resolve conflitos no Git; cada conversa pode abrir seu próprio worktree sem tocar nas alterações que você está fazendo. Se o GitHub Actions ou o GitLab CI quebrar, ele lê os logs de falha, corrige e executa de novo. Também trabalha via SSH em servidores remotos.
@@ -92,7 +112,43 @@ A interface é compatível com 15 idiomas, várias janelas e temas claro e escur
 ## Duas formas de usar
 
 - **Usar o serviço que operamos**: depois que sua empresa se cadastra, os membros só precisam fazer login, e não há servidores para manter. Nós conectamos os modelos e a empresa paga tudo em um só lugar, sem que ninguém precise procurar um provedor ou solicitar uma API Key.
-- **Implantação própria (planejada)**: instalar o backend nos seus próprios servidores; fale conosco se precisar.
+- **Hospedar você mesmo**: instale o backend no seu próprio servidor e conecte APIs de provedores de modelos ou modelos da sua rede interna. Os funcionários baixam o aplicativo de desktop do seu servidor, e os administradores decidem quando publicar atualizações. Veja [Instalar no seu próprio servidor](#instalar-no-seu-próprio-servidor).
+
+## Instalar no seu próprio servidor
+
+1. Prepare um servidor Linux com [Docker](https://docs.docker.com/engine/install/) instalado. Se um servidor na China continental não conseguir acessar o site da Docker, execute primeiro o comando da etapa 2: ele mostra como instalar o Docker a partir de um espelho na China. Execute-o novamente depois de instalar o Docker.
+
+2. Faça login no servidor e execute no terminal:
+
+   ```
+   curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
+   ```
+
+   Por padrão, o IP da LAN do servidor se torna o endereço que os funcionários usam, então defina primeiro um IP fixo para o servidor.
+
+   Se um aplicativo de VPN ou proxy no computador de um funcionário bloquear o endereço da empresa, adicione o endereço ou o IP do servidor à lista de conexão direta (bypass) dele.
+
+3. Quando terminar, pressione Enter conforme indicado, abra no navegador o link exibido na tela e configure a conta de administrador.
+
+Depois de instalar, execute `sudo stabledge backup-keys` uma vez e copie o backup para outra máquina. Se as chaves forem perdidas, os dados criptografados nunca mais poderão ser abertos.
+
+Para usar um nome de domínio, outra porta ou um modelo interno, adicione as opções no final do comando:
+
+| O que fazer | Opção |
+|---|---|
+| Usar um nome de domínio, com a porta 80 acessível pela Internet | `… \| sudo bash -s -- --domain se.example.com` |
+| Usar um nome de domínio que só funciona na sua rede interna | `… \| sudo bash -s -- --domain se.example.com --tls-mode internal` |
+| Usar uma porta diferente de 443 | `… \| sudo bash -s -- --https-port 9443` |
+| Conectar um modelo interno | `… \| sudo bash -s -- --model-origin http://<host>:<port>` |
+
+A compreensão de imagens usa por padrão o primeiro modelo que aceita imagens. Se quiser fixar um, em `/opt/stabledge/.env` defina `SE_DAB_DEFAULT_VISION_MODEL` com o identificador desse modelo e execute `sudo sh -c 'cd /opt/stabledge && docker compose up -d dab'`. Indique apenas um modelo que aceita imagens: se você puser um modelo só de texto, as imagens continuarão sendo enviadas para ele.
+
+### Colocar para os funcionários usarem
+
+1. Na web, adicione um provedor de modelos e escolha os modelos.
+2. Abra **Atualizações do sistema → Instaladores para desktop**, obtenha e publique os instaladores das plataformas que os funcionários vão usar. Se não publicar, os funcionários não conseguem baixar.
+3. Adicione membros e envie a eles o endereço e a forma de login.
+4. Os funcionários fazem login na web, baixam o aplicativo de desktop e entram com o código de conexão exibido na web.
 
 ## Requisitos para hospedagem própria
 
@@ -115,6 +171,10 @@ Estas são estimativas. Não fizemos testes de carga com 20 pessoas trabalhando 
 - Não há backups agendados. Configure os seus.
 - A base de conhecimento só pode ser pesquisada por palavras-chave; ainda não dá para pesquisar por significado. No aplicativo de desktop, a “Base de conhecimento na nuvem” não tem caixa de pesquisa: os arquivos enviados precisam ser encontrados por pasta, ou você pede ao Agent para pesquisar pelo nome do arquivo; na web, eles podem ser encontrados pesquisando pelo texto.
 - O aplicativo de desktop ainda não suporta entrada de voz.
+- Ainda não é possível importar membros do Feishu, DingTalk, WeCom ou outros diretórios. Na etapa 3 da configuração inicial, clique em “Importar mais tarde”.
+- O StablEdge Model Plan é um serviço de modelos que oferecemos, disponível para toda a empresa, assim como conectar outro provedor de modelos. Nesta versão ele ainda não está disponível e por enquanto não há entrada na web; isso não impede que você conecte outros provedores de modelos agora.
+- Certificados públicos automáticos para nomes de domínio reais e atualizações baixadas de um endereço público ainda não foram testados.
+- Se o computador original nunca foi atualizado para esta versão, as tarefas atribuídas a colegas na versão antiga não voltam para “Atribuídas por mim” depois de fazer login em um computador novo: elas aparecem apenas como tarefas comuns, e o registro da atribuição e o motivo da devolução também não são restaurados.
 
 ## Onde ficam armazenados e para onde são enviados os dados da hospedagem própria
 
@@ -131,7 +191,7 @@ Estas são estimativas. Não fizemos testes de carga com 20 pessoas trabalhando 
 
 ## Código
 
-O código será publicado em uma versão futura.
+Este repositório contém atualmente instruções de instalação e avisos de licença. Os repositórios de código-fonte ainda não são públicos. As imagens de instalação incluem o código-fonte do backend. Seu uso está sujeito ao [resumo da licença](../LICENSE-SUMMARY.txt).
 
 ## Licença
 
@@ -142,7 +202,9 @@ O StablEdge Edição Team usa a licença de código disponível da StablEdge. É
 
 É destinado apenas ao uso interno da sua própria empresa. Cada empresa pode rodar gratuitamente apenas um ambiente de produção, mais um ambiente de teste.
 
-Os termos completos serão publicados mais tarde.
+Os termos completos serão publicados mais tarde. Até lá, aplica-se o [resumo da licença](../LICENSE-SUMMARY.txt).
+
+Componentes de terceiros e suas licenças estão listados em [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md) e [THIRD_PARTY_LICENSES](../THIRD_PARTY_LICENSES/).
 
 ## Contato
 

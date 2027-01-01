@@ -8,8 +8,11 @@ StablEdge Edición Team es un asistente de escritorio con IA para equipos y empr
 
 - **Los empleados usan la aplicación de escritorio**: compatible con Windows, macOS y Linux; inician sesión con la cuenta de la empresa y los modelos los configura la empresa de forma centralizada, sin tener que solicitar una API Key por su cuenta.
 - **Los administradores usan la web**: quién puede usar qué modelos, cuánto consume al mes y a qué datos puede acceder se gestiona desde un único panel.
+- **Se puede instalar en tu propio servidor**: las cuentas, los historiales de conversación y la base de conocimiento compartida se guardan en tu servidor, y los modelos se conectan al proveedor que elijas o a modelos de tu red interna.
 
-[Funciones de equipo](#funciones-de-equipo) · [Panel de administración](#panel-de-administración) · [Agent de escritorio](#agent-de-escritorio) · [Dónde se almacenan y adónde se envían los datos del autoalojamiento](#dónde-se-almacenan-y-adónde-se-envían-los-datos-del-autoalojamiento)
+[Funciones de equipo](#funciones-de-equipo) · [Panel de administración](#panel-de-administración) · [Agent de escritorio](#agent-de-escritorio) · [Instalar en tu propio servidor](#instalar-en-tu-propio-servidor) · [Dónde se almacenan y adónde se envían los datos del autoalojamiento](#dónde-se-almacenan-y-adónde-se-envían-los-datos-del-autoalojamiento)
+
+Lo siguiente describe las funciones de la versión autoalojada 0.4.6.3.
 
 ## Funciones de equipo
 
@@ -21,11 +24,17 @@ StablEdge Edición Team es un asistente de escritorio con IA para equipos y empr
 - **Las tareas recibidas tienen un límite de permisos**: en las tareas que te asigna un compañero, el Agent como máximo modifica código de este equipo; el commit y el push requieren tu aprobación cada vez. Ejecutar comandos y acceder a Internet no están permitidos de forma predeterminada; puedes habilitarlos por separado para compañeros de confianza.
 - **Tareas externas**: se pueden recibir tareas de GitHub y Feishu. Tus propias tareas no se sincronizan de forma predeterminada con plataformas externas.
 
+<p align="center"><img src="../docs/images/team-board-en.png" alt="Tablero de tareas" width="880" /></p>
+
 ### Colaborar con compañeros
 
 - **Reenviar conversaciones**: reenvía a un compañero lo que has hablado con el Agent, con un mensaje y archivos adjuntos si quieres. El destinatario puede responder o añadirlo a sus propias tareas pendientes.
 - **Pedir al Agent de un compañero que lo resuelva**: solo cuando el otro acepta empieza a trabajar su Agent; la respuesta se genera primero como borrador y él mismo pulsa enviar.
 - **Centro de mensajes**: mensajes de compañeros, chats grupales, tareas pendientes, notificaciones y anuncios en un solo lugar.
+
+<p align="center"><img src="../docs/images/team-share-en.png" alt="Reenviar una conversación a un compañero" width="880" /></p>
+
+<p align="center"><img src="../docs/images/team-messages-en.png" alt="Centro de mensajes" width="880" /></p>
 
 ### Base de conocimiento compartida
 
@@ -45,12 +54,14 @@ Documenta las prácticas que funcionan como habilidades y publícalas para tu de
 
 ## Panel de administración
 
+<p align="center"><img src="../docs/images/web-overview-en.png" alt="Resumen del panel de administración" width="880" /></p>
+
 | Qué quieres gestionar | Qué puedes hacer |
 |---|---|
 | Miembros | Añadir, invitar y desactivar miembros; asignar roles, puestos y números de empleado |
 | Departamentos | Departamentos de varios niveles; una persona tiene un departamento principal y puede pertenecer también a otros; cada departamento puede tener un responsable |
 | Roles y permisos | Tres roles: Responsable de la organización, Responsable del departamento y Miembro; además, políticas de permisos que permiten o deniegan por persona o departamento, y la denegación tiene prioridad; se puede previsualizar qué permisos tiene finalmente una persona |
-| Modelos | Añadir proveedores y claves, elegir modelos y probarlos |
+| Modelos | Añadir proveedores y claves, elegir modelos y probarlos; definir el modelo predeterminado, el modelo para los sub-Agent y cuál usar si falla |
 | Autorización de modelos | Definir qué modelos puede usar cada departamento o miembro |
 | Cuotas | Fijar la cuota mensual total del departamento y la cuota mensual de cada miembro; de forma predeterminada se avisa al llegar al 80%; los empleados pueden solicitar más cuota, que aprueba su superior |
 | Consumo | Consultar llamadas, Tokens y coste por miembro, modelo y fecha; se puede filtrar por departamento y exportar a CSV |
@@ -62,12 +73,21 @@ Documenta las prácticas que funcionan como habilidades y publícalas para tu de
 
 Las cuotas se calculan por importe. Cuando a un miembro se le asigna una cuota, no puede usar modelos cuyo precio no esté definido; configura antes los precios.
 
+| | |
+|---|---|
+| <img src="../docs/images/web-members-en.png" alt="Miembros" /> **Miembros** | <img src="../docs/images/web-departments-en.png" alt="Estructura organizativa" /> **Estructura organizativa** |
+| <img src="../docs/images/web-installers-en.png" alt="Instaladores de escritorio" /> **Instaladores de escritorio** | <img src="../docs/images/web-branding-en.png" alt="Marca de Agent" /> **Marca de Agent** |
+
 ### Publicar y actualizar la aplicación de escritorio
 
 - **Distribución desde tu servidor**: los administradores obtienen en la web los instaladores para Windows, macOS y Linux y, una vez publicados, los empleados los descargan desde la página de descargas de su propia empresa. Los instaladores pueden incluir el tema de la empresa y la dirección del servidor.
 - **Aviso de nuevas versiones**: el servidor comprueba una vez al día si hay nuevas versiones y, si las hay, avisa a los administradores. Los administradores deciden cuándo se publican.
+- **Actualización dentro de la aplicación**: al publicar con «Publicar y avisar», al empleado le aparece un diálogo y con un clic actualiza y reinicia.
+- **Actualización forzada**: en las versiones importantes se puede marcar «Actualización forzada» y el empleado no puede aplazarla. Si la instalación falla, puede seguir usando la app de momento; el aviso volverá a aparecer.
 
 ## Agent de escritorio
+
+<p align="center"><img src="../docs/images/hero-en.png" alt="Ventana principal de la aplicación de escritorio" width="880" /></p>
 
 **Escribir código como con un equipo de ingeniería.**
 El Agent entiende todo el repositorio antes de actuar: modifica código, ejecuta compilaciones y pruebas, lee los errores y sigue corrigiendo. Incluye editor de código y terminal; puede hacer commits, ramas y resolver conflictos de Git; cada conversación puede abrir su propio worktree sin tocar los cambios que tienes en curso. Si GitHub Actions o GitLab CI fallan, puede leer los registros de error, corregir y volver a ejecutar. También puede trabajar por SSH en servidores remotos.
@@ -92,7 +112,43 @@ La interfaz admite 15 idiomas, varias ventanas y temas claro y oscuro.
 ## Dos formas de usarlo
 
 - **Usar el servicio que operamos**: una vez dada de alta tu empresa, los miembros solo tienen que iniciar sesión y no hay servidores que mantener. Nosotros conectamos los modelos y la empresa paga todo en un solo lugar, así nadie tiene que buscar un proveedor ni solicitar una API Key.
-- **Autoalojamiento (previsto)**: instalar el backend en tus propios servidores; contáctanos si lo necesitas.
+- **Autoalojamiento**: instala el backend en tu propio servidor y conecta las API de proveedores de modelos o modelos de tu red interna. Los empleados descargan la aplicación de escritorio desde tu servidor y los administradores deciden cuándo publicar las actualizaciones. Consulta [Instalar en tu propio servidor](#instalar-en-tu-propio-servidor).
+
+## Instalar en tu propio servidor
+
+1. Prepara un servidor Linux con [Docker](https://docs.docker.com/engine/install/) instalado. Si un servidor en China continental no puede acceder al sitio web de Docker, ejecuta primero el comando del paso 2: muestra cómo instalar Docker desde un espejo en China. Vuelve a ejecutarlo cuando Docker esté instalado.
+
+2. Inicia sesión en el servidor y ejecuta en la terminal:
+
+   ```
+   curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
+   ```
+
+   De forma predeterminada, la IP de la LAN del servidor se convierte en la dirección que usan los empleados, así que asígnale primero una IP fija al servidor.
+
+   Si una aplicación de VPN o proxy en el ordenador de un empleado bloquea la dirección de la empresa, añade la dirección o la IP del servidor a su lista de conexión directa (excepción).
+
+3. Cuando termine, pulsa Intro como se indica, abre en un navegador el enlace que aparece en pantalla y configura la cuenta de administrador.
+
+Después de instalar, ejecuta una vez `sudo stabledge backup-keys` y copia la copia de seguridad a otra máquina. Si se pierden las claves, los datos cifrados nunca podrán volver a abrirse.
+
+Para usar un nombre de dominio, otro puerto o un modelo interno, añade las opciones al final del comando:
+
+| Qué quieres hacer | Opción |
+|---|---|
+| Usar un nombre de dominio, con el puerto 80 accesible desde Internet | `… \| sudo bash -s -- --domain se.example.com` |
+| Usar un nombre de dominio que solo funcione en tu red interna | `… \| sudo bash -s -- --domain se.example.com --tls-mode internal` |
+| Usar un puerto distinto de 443 | `… \| sudo bash -s -- --https-port 9443` |
+| Conectar un modelo interno | `… \| sudo bash -s -- --model-origin http://<host>:<port>` |
+
+La comprensión de imágenes usa de forma predeterminada el primer modelo que admite imágenes. Si quieres fijar uno concreto, en `/opt/stabledge/.env` define `SE_DAB_DEFAULT_VISION_MODEL` con el identificador de ese modelo y ejecuta `sudo sh -c 'cd /opt/stabledge && docker compose up -d dab'`. Indica solo un modelo que admita imágenes: si pones uno solo de texto, las imágenes se le seguirán enviando.
+
+### Ponerlo en marcha para los empleados
+
+1. En la web, añade un proveedor de modelos y elige los modelos.
+2. Abre **Actualizaciones del sistema → Instaladores de escritorio**, obtén los instaladores de las plataformas que usarán los empleados y publícalos. Si no los publicas, los empleados no podrán descargarlos.
+3. Añade miembros y envíales la dirección web y la forma de iniciar sesión.
+4. Los empleados inician sesión en la web, descargan la aplicación de escritorio y entran con el código de conexión que aparece en la web.
 
 ## Requisitos del autoalojamiento
 
@@ -115,6 +171,10 @@ Son estimaciones. No hemos hecho pruebas de carga con 20 personas trabajando a l
 - No hay copias de seguridad programadas. Configura las tuyas.
 - La base de conocimiento solo se puede buscar por palabras clave; todavía no se puede buscar por significado. En la aplicación de escritorio, «Base de conocimiento en la nube» no tiene cuadro de búsqueda: los archivos subidos hay que buscarlos por carpetas, o puedes pedir al Agent que los busque por nombre de archivo; en la web, se encuentran buscando por su texto.
 - La aplicación de escritorio aún no admite entrada de voz.
+- Todavía no se pueden importar miembros desde Feishu, DingTalk, WeCom u otros directorios. En el paso 3 de la configuración inicial, haz clic en «Importar más tarde».
+- StablEdge Model Plan es un servicio de modelos que ofrecemos, disponible para toda la empresa, igual que conectar otro proveedor de modelos. En esta versión aún no está disponible y por ahora no aparece ninguna entrada en la web; esto no afecta a que puedas conectar ya otros proveedores de modelos.
+- Los certificados públicos automáticos para nombres de dominio reales y las actualizaciones descargadas desde una dirección pública aún no se han probado.
+- Si el ordenador original nunca se ha actualizado a esta versión, las tareas asignadas a compañeros en la versión antigua no vuelven a «Enviadas» tras iniciar sesión en un ordenador nuevo: solo se muestran como tareas normales, y el registro de la asignación y el motivo de la devolución tampoco se restauran.
 
 ## Dónde se almacenan y adónde se envían los datos del autoalojamiento
 
@@ -131,7 +191,7 @@ Son estimaciones. No hemos hecho pruebas de carga con 20 personas trabajando a l
 
 ## Código
 
-El código se publicará en una versión posterior.
+Este repositorio contiene actualmente instrucciones de instalación y avisos de licencia. Los repositorios de código fuente aún no son públicos. Las imágenes de instalación incluyen el código fuente del backend. Su uso está sujeto al [resumen de licencia](../LICENSE-SUMMARY.txt).
 
 ## Licencia
 
@@ -142,7 +202,9 @@ StablEdge Edición Team usa la licencia de código disponible de StablEdge. Se p
 
 Es solo para uso interno de tu propia empresa. Cada empresa solo puede ejecutar gratis un único entorno de producción, además de un entorno de pruebas.
 
-Las condiciones completas se publicarán más adelante.
+Las condiciones completas se publicarán más adelante. Hasta entonces, se aplica el [resumen de licencia](../LICENSE-SUMMARY.txt).
+
+Los componentes de terceros y sus licencias figuran en [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md) y [THIRD_PARTY_LICENSES](../THIRD_PARTY_LICENSES/).
 
 ## Contacto
 
