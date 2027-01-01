@@ -6,6 +6,20 @@
 
 StablEdge Team is a source-available AI desktop assistant for teams and companies. On their own computers, employees ask the Agent to write code, edit documents and look things up, and can assign work that needs someone else directly to colleagues. Admins manage members, models, permissions, quotas and updates on the web.
 
+**Server**: x86_64 Linux, Docker Engine 24 or later, Docker Compose 2.18 or later, and root access. Ports 80 and 443 must be free. Log in to the server and run:
+
+```
+curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
+```
+
+If you can't reach that address, use the same script from GitHub:
+
+```
+curl -fsSL https://github.com/StablEdge/StablEdge-Team/releases/latest/download/install.sh | sudo bash
+```
+
+[Install on your own server](#install-on-your-own-server) · [Self-hosting requirements](#self-hosting-requirements)
+
 - **Employees use the desktop app**: Works on Windows, macOS and Linux. Sign in with your company account; models are set up for the whole company, so there is no API key to apply for.
 - **Admins use the web**: Who can use which models, how much they use each month and what data they can see are all managed in one admin console.
 - **Can be installed on your own server**: Accounts, conversation records and shared knowledge bases are stored on your server, and models connect to the provider you choose or to internal models.

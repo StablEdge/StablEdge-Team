@@ -6,6 +6,20 @@
 
 StablEdge 團隊版是為團隊和企業而設的 AI 桌面助手，原始碼可用。員工在自己的電腦上讓 Agent 寫程式、修改文件、查資料，需要其他人接手的工作可以直接派給同事。管理員在網頁上管理成員、模型、權限、額度和更新。
 
+**伺服器**：x86_64 的 Linux，Docker Engine 24 以上，Docker Compose 2.18 以上，有 root 權限。80 和 443 端口不能被佔用。登入伺服器，在終端機裡執行：
+
+```
+curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
+```
+
+這個地址打不開時，用 GitHub 上的同一份腳本：
+
+```
+curl -fsSL https://github.com/StablEdge/StablEdge-Team/releases/latest/download/install.sh | sudo bash
+```
+
+[自部署安裝](#自部署安裝) · [自部署的系統要求](#自部署的系統要求)
+
 - **員工使用桌面端**：支援 Windows、macOS、Linux，以公司帳戶登入，模型由公司統一配置，毋須自行申請 API Key。
 - **管理員使用網頁**：哪些人可以用哪些模型、每月用多少、可以看到哪些資料，全部在同一個後台管理。
 - **可以安裝在自己的伺服器上**：帳戶、對話記錄和共享知識庫都儲存在你的伺服器，模型則接駁你選擇的服務商或內網模型。

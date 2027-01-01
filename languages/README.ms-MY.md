@@ -6,6 +6,20 @@
 
 StablEdge Edisi Pasukan ialah pembantu desktop AI untuk pasukan dan perusahaan, kod sumber tersedia. Pekerja menggunakan Agent pada komputer sendiri untuk menulis kod, menyunting dokumen dan mencari maklumat; kerja yang perlu diambil alih oleh orang lain boleh terus diberikan kepada rakan sekerja. Pentadbir mengurus ahli, model, kebenaran, kuota dan kemas kini di web.
 
+**Pelayan**: Linux x86_64, Docker Engine 24 atau lebih baharu, Docker Compose 2.18 atau lebih baharu, dan akses root. Port 80 dan 443 mesti kosong. Log masuk ke pelayan dan jalankan dalam terminal:
+
+```
+curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
+```
+
+Jika anda tidak dapat membuka alamat ini, gunakan skrip yang sama dari GitHub:
+
+```
+curl -fsSL https://github.com/StablEdge/StablEdge-Team/releases/latest/download/install.sh | sudo bash
+```
+
+[Pasang pada pelayan anda sendiri](#pasang-pada-pelayan-anda-sendiri) · [Keperluan untuk hos sendiri](#keperluan-untuk-hos-sendiri)
+
 - **Pekerja menggunakan aplikasi desktop**: menyokong Windows, macOS dan Linux, log masuk dengan akaun syarikat. Model disediakan oleh syarikat, jadi tiada siapa perlu memohon API Key sendiri.
 - **Pentadbir menggunakan web**: siapa boleh menggunakan model yang mana, berapa banyak digunakan setiap bulan dan data apa yang boleh dilihat, semuanya diurus dalam satu konsol.
 - **Boleh dipasang pada pelayan anda sendiri**: akaun, rekod perbualan dan pangkalan pengetahuan dikongsi disimpan pada pelayan anda; model disambungkan kepada penyedia pilihan anda atau model dalam rangkaian dalaman anda.

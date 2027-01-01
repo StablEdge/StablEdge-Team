@@ -6,6 +6,20 @@
 
 StablEdge Team-Edition ist ein KI-Desktop-Assistent für Teams und Unternehmen, dessen Quellcode verfügbar ist (Source-available). Mitarbeitende lassen den Agent auf ihrem eigenen Computer Code schreiben, Dokumente bearbeiten und nach Informationen suchen; was jemand anderes übernehmen soll, lässt sich direkt an Kollegen delegieren. Administratoren verwalten im Web Mitglieder, Modelle, Berechtigungen, Kontingente und Updates.
 
+**Server**: x86_64 Linux, Docker Engine 24 oder neuer, Docker Compose 2.18 oder neuer und root-Zugriff. Die Ports 80 und 443 müssen frei sein. Melde dich auf dem Server an und führe im Terminal aus:
+
+```
+curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
+```
+
+Wenn du diese Adresse nicht öffnen kannst, verwende dasselbe Skript von GitHub:
+
+```
+curl -fsSL https://github.com/StablEdge/StablEdge-Team/releases/latest/download/install.sh | sudo bash
+```
+
+[Installation auf deinem eigenen Server](#installation-auf-deinem-eigenen-server) · [Anforderungen an das Selbsthosting](#anforderungen-an-das-selbsthosting)
+
 - **Mitarbeitende nutzen die Desktop-App**: unterstützt Windows, macOS und Linux; Anmeldung mit dem Firmenkonto, und die Modelle richtet das Unternehmen zentral ein, ohne dass jemand selbst einen API Key beantragen muss.
 - **Administratoren nutzen das Web**: wer welche Modelle nutzen darf, wie viel pro Monat verbraucht wird und wer welche Daten sehen darf, wird in einer Oberfläche verwaltet.
 - **Läuft auf deinem eigenen Server**: Konten, Gesprächsaufzeichnungen und die gemeinsame Wissensdatenbank liegen auf deinem Server, und die Modelle kommen vom Anbieter deiner Wahl oder aus deinem internen Netzwerk.

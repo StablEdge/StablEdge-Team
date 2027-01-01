@@ -6,6 +6,20 @@
 
 StablEdge Édition Team est un assistant de bureau IA pour les équipes et les entreprises, dont le code source est disponible (source-available). Les employés demandent à l'Agent, sur leur propre ordinateur, d'écrire du code, de modifier des documents et de chercher des informations ; ce qu'un autre doit reprendre se confie directement à des collègues. Les administrateurs gèrent sur le web les membres, les modèles, les permissions, les quotas et les mises à jour.
 
+**Serveur** : Linux x86_64, Docker Engine 24 ou plus récent, Docker Compose 2.18 ou plus récent, et accès root. Les ports 80 et 443 doivent être libres. Connectez-vous au serveur et exécutez dans le terminal :
+
+```
+curl -fsSL https://www.stabledge.cn/team/install.sh | sudo bash
+```
+
+Si vous ne pouvez pas accéder à cette adresse, utilisez le même script depuis GitHub :
+
+```
+curl -fsSL https://github.com/StablEdge/StablEdge-Team/releases/latest/download/install.sh | sudo bash
+```
+
+[Installer sur votre propre serveur](#installer-sur-votre-propre-serveur) · [Configuration requise pour l'auto-hébergement](#configuration-requise-pour-lauto-hébergement)
+
 - **Les employés utilisent l'application de bureau** : compatible avec Windows, macOS et Linux ; connexion avec le compte de l'entreprise, modèles configurés par l'entreprise, sans avoir à demander soi-même une API Key.
 - **Les administrateurs utilisent le web** : qui peut utiliser quels modèles, combien est consommé par mois et quelles données sont visibles se gèrent dans une seule console.
 - **Installable sur votre propre serveur** : comptes, enregistrements des conversations et base de connaissances partagée sont stockés sur votre serveur, et les modèles se connectent au fournisseur que vous choisissez ou à un modèle interne.
