@@ -153,6 +153,7 @@ Für Bildverständnis wird standardmäßig automatisch das erste Modell gewählt
 
 1. Füge im Web einen Modellanbieter hinzu und wähle die Modelle aus.
 2. Öffne **Systemaktualisierungen → Desktop-Installationsprogramme**, hole die Installationsprogramme für die Plattformen, die Mitarbeitende brauchen, und veröffentliche sie. Ohne Veröffentlichung können Mitarbeitende sie nicht herunterladen.
+   - Wenn „Die Downloadquelle ist nicht erreichbar“ angezeigt wird oder der Download sehr langsam ist, wähle im Popup „Offizieller China-Spiegel“ aus und klicke dann auf „Abrufen“.
 3. Füge Mitglieder hinzu und schicke ihnen die Adresse und die Anmeldeart.
 4. Mitarbeitende melden sich im Web an, laden die Desktop-App herunter und melden sich mit dem Verbindungscode aus dem Web an.
 

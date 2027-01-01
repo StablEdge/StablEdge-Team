@@ -153,6 +153,7 @@ By default, image understanding uses the first available model that supports ima
 
 1. Add a model provider and choose the models on the web.
 2. Open **System updates → Desktop installers** and get and publish the platforms your employees use. Nothing can be downloaded until you publish.
+   - If you see "The download source is unreachable" or the download is very slow, choose "Official China mirror" in the dialog, then click "Get".
 3. Add members and send them the address and how to sign in.
 4. Employees sign in on the web, download the desktop app, and sign in with the connection code shown on the web.
 

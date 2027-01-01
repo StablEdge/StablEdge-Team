@@ -153,6 +153,7 @@ Pour la compréhension d'images, le premier modèle qui prend en charge les imag
 
 1. Ajoutez un fournisseur de modèles sur le web et choisissez les modèles.
 2. Ouvrez **Mises à jour système → Installateurs de bureau**, récupérez et publiez les installateurs des plateformes dont vos employés ont besoin. Sans publication, les employés ne peuvent pas les télécharger.
+   - Si vous voyez « Impossible de joindre la source de téléchargement » ou si le téléchargement est très lent, choisissez « Miroir officiel pour la Chine » dans la fenêtre, puis cliquez sur « Obtenir ».
 3. Ajoutez des membres et envoyez-leur l'adresse et le mode de connexion.
 4. Les employés se connectent au web, téléchargent l'application de bureau et se connectent avec le code de liaison affiché sur le web.
 

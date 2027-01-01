@@ -153,6 +153,7 @@ La comprensión de imágenes usa de forma predeterminada el primer modelo que ad
 
 1. En la web, añade un proveedor de modelos y elige los modelos.
 2. Abre **Actualizaciones del sistema → Instaladores de escritorio**, obtén los instaladores de las plataformas que usarán los empleados y publícalos. Si no los publicas, los empleados no podrán descargarlos.
+   - Si ves «No se puede conectar con la fuente de descarga» o la descarga es muy lenta, elige «Espejo oficial para China» en el diálogo y luego haz clic en «Obtener».
 3. Añade miembros y envíales la dirección web y la forma de iniciar sesión.
 4. Los empleados inician sesión en la web, descargan la aplicación de escritorio y entran con el código de conexión que aparece en la web.
 

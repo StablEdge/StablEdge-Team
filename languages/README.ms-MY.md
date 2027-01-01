@@ -153,6 +153,7 @@ Pemahaman imej secara lalai memilih model pertama yang menyokong imej secara aut
 
 1. Tambah penyedia model di web dan pilih model.
 2. Buka **Kemas kini sistem → Pemasang desktop**, dapatkan dan terbitkan pemasang untuk platform yang hendak digunakan pekerja. Jika tidak diterbitkan, pekerja tidak dapat memuat turunnya.
+   - Jika anda melihat "Sumber muat turun tidak dapat dicapai" atau muat turun sangat perlahan, pilih "Cermin rasmi China" dalam kotak dialog, kemudian klik "Dapatkan".
 3. Tambah ahli dan hantar URL serta kaedah log masuk kepada mereka.
 4. Pekerja log masuk ke web, memuat turun aplikasi desktop, kemudian log masuk dengan kod sambungan di web.
 

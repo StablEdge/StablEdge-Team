@@ -153,6 +153,7 @@ A compreensão de imagens usa por padrão o primeiro modelo que aceita imagens. 
 
 1. Na web, adicione um provedor de modelos e escolha os modelos.
 2. Abra **Atualizações do sistema → Instaladores para desktop**, obtenha e publique os instaladores das plataformas que os funcionários vão usar. Se não publicar, os funcionários não conseguem baixar.
+   - Se aparecer “Não é possível conectar à fonte de download” ou o download estiver muito lento, escolha “Espelho oficial para a China” na caixa de diálogo e clique em “Obter”.
 3. Adicione membros e envie a eles o endereço e a forma de login.
 4. Os funcionários fazem login na web, baixam o aplicativo de desktop e entram com o código de conexão exibido na web.
 
